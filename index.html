@@ -1,0 +1,1235 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yurumy Family Massage &amp; Reflexology</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;700&amp;family=Figtree:wght@400;500;600&amp;family=Noto+Sans+JP:wght@400;500;700&amp;family=Jost:wght@400;500&amp;family=Gochi+Hand&amp;family=Yomogi&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+html{scroll-behavior:smooth}
+a:hover{opacity:.85}
+@keyframes menupop{from{opacity:0;transform:translateY(-10px) scale(.96)}to{opacity:1;transform:none}}
+@keyframes itemin{from{opacity:0;transform:translateX(10px)}to{opacity:1;transform:none}}
+.menu-pop{animation:menupop .38s cubic-bezier(.22,1,.36,1) both}
+.menu-pop>*{animation:itemin .42s cubic-bezier(.22,1,.36,1) both}
+.menu-pop>*:nth-child(1){animation-delay:.04s}.menu-pop>*:nth-child(2){animation-delay:.08s}.menu-pop>*:nth-child(3){animation-delay:.12s}.menu-pop>*:nth-child(4){animation-delay:.16s}.menu-pop>*:nth-child(5){animation-delay:.2s}.menu-pop>*:nth-child(6){animation-delay:.24s}
+.menu-pop a,.menu-pop button{transition:background .25s ease}
+.menu-pop a:hover,.menu-pop button:hover{background:rgba(255,255,255,.1) !important}
+@media (prefers-reduced-motion:reduce){.menu-pop,.menu-pop>*{animation:none}}
+.city-btn{width:100%;min-height:44px;display:flex;align-items:center;gap:10px;background:transparent;border:none;border-radius:10px;padding:0 8px;color:#1B2E24;font-size:16px;font-weight:600;text-align:left;cursor:pointer;transition:background .2s ease,transform .2s ease}
+.city-btn svg{color:#356858;flex:none}
+.city-btn:hover{background:#DCE9E1;transform:translateX(3px)}
+@media (max-width:520px){.navgreet div:nth-child(2){display:none}.navgreet div:nth-child(1){font-size:20px !important}}
+.hero-night{background-image:url(images/a2470897fab370b17c61d6bbe207cb2e.jpg);background-size:cover;background-position:center 35%}
+.hero-photo{background-image:url(images/94d031e3a0628a94b24af56e8ce6b1a5.jpg);background-size:cover;background-position:center 35%;transition:filter .6s ease}
+button{font-family:inherit;cursor:pointer}
+@keyframes lbpop{from{opacity:0;transform:translateY(24px) scale(.88)}to{opacity:1;transform:none}}
+.lb-pop{animation:lbpop .32s cubic-bezier(.2,.8,.2,1)}
+.photo-img{transition:transform .6s ease}
+.svc-card:hover .photo-img{transform:scale(1.07)}
+.svc-card:focus-visible{outline:3px solid #DCE9E1;outline-offset:3px}
+@keyframes cardreveal{from{opacity:0;transform:translateY(56px) scale(.84)}to{opacity:1;transform:none}}
+@keyframes imgreveal{from{transform:scale(1.55)}to{transform:scale(1)}}
+@supports (animation-timeline: view()){
+.svc-card{animation:cardreveal linear both;animation-timeline:view();animation-range:entry 0% entry 60%}
+.svc-card:nth-child(2){animation-range:entry 8% entry 68%}
+.svc-card:nth-child(3){animation-range:entry 16% entry 76%}
+.svc-card:nth-child(4){animation-range:entry 24% entry 84%}
+.photo-wrap{animation:imgreveal linear both;animation-timeline:view();animation-range:entry 0% entry 90%}
+}
+@media (prefers-reduced-motion: reduce){.svc-card,.photo-wrap{animation:none !important}}
+section[id]{scroll-margin-top:100px}
+.about-photo{position:absolute;right:0;top:0;bottom:0;width:58%;height:100%;object-fit:cover;object-position:center 18%;display:block}
+.about-shade{position:absolute;left:0;top:0;right:0;bottom:0;background:linear-gradient(90deg,#1F4D3F 0%,#1F4D3F 40%,rgba(31,77,63,0.8) 55%,rgba(31,77,63,0) 80%)}
+.about-text{position:relative;z-index:3;max-width:580px;padding:56px}
+.about-hit{position:absolute;right:0;top:0;bottom:0;width:42%;z-index:2;background:transparent;border:none;padding:0;margin:0;cursor:zoom-in}
+.about-p{font-family:'Jost','Figtree',sans-serif;font-size:17px;line-height:1.7;letter-spacing:0.02em;color:#FFFFFF;text-align:justify;margin:0 0 20px}
+.about-p:last-child{margin-bottom:0}
+@keyframes aboutreveal{from{opacity:0;transform:scale(1.5)}to{opacity:1;transform:none}}
+@supports (animation-timeline: view()){.about-card{animation:cardreveal linear both;animation-timeline:view();animation-range:entry 0% entry 60%}.about-photo{animation:aboutreveal linear both;animation-timeline:view();animation-range:entry 0% entry 85%}}
+@media (prefers-reduced-motion: reduce){.about-card,.about-photo{animation:none !important}}
+@media (max-width:760px){.about-card{display:block !important}.about-photo{width:100%;height:340px;bottom:auto;object-position:center 15%}.about-shade{background:linear-gradient(180deg,rgba(31,77,63,0.1) 0,rgba(31,77,63,0.55) 250px,#1F4D3F 340px)}.about-text{max-width:none;padding:290px 24px 36px}.about-hit{width:100%;height:280px;bottom:auto}}
+.dlink{position:relative;color:#FFFFFF;text-decoration:none;font-size:15px;font-weight:500;letter-spacing:.01em;padding:14px 2px;display:inline-flex;align-items:center;gap:6px;background:transparent;border:none;white-space:nowrap}
+.dlink::after{content:"";position:absolute;left:2px;right:2px;bottom:8px;height:2px;border-radius:2px;background:#DCE9E1;transform:scaleX(0);transform-origin:left;transition:transform .3s cubic-bezier(.22,1,.36,1)}
+.dlink:hover::after,.ddrop:hover>.dlink::after,.ddrop:focus-within>.dlink::after{transform:scaleX(1)}
+.ddrop{position:relative}
+.dmenu{display:none;position:absolute;top:100%;left:50%;transform:translateX(-50%);padding-top:6px;z-index:70}
+.ddrop:hover .dmenu,.ddrop:focus-within .dmenu{display:block;animation:menupop .3s cubic-bezier(.22,1,.36,1) both}
+.dpanel{min-width:230px;background:rgba(21,58,46,0.97);border:1px solid rgba(255,255,255,0.18);border-radius:16px;padding:8px;box-sizing:border-box;display:flex;flex-direction:column;box-shadow:0 18px 40px rgba(0,0,0,.28)}
+.dpanel button{width:100%;min-height:44px;padding:0 14px;display:flex;align-items:center;background:transparent;border:none;border-radius:10px;color:#FFFFFF;font-size:15px;text-align:left;transition:background .2s ease}
+.dpanel button:hover{background:rgba(255,255,255,.12)}
+.langbtn{border:1px solid rgba(255,255,255,0.4) !important;border-radius:999px !important;padding:0 14px !important;min-height:40px !important;transition:background .2s ease}
+.langbtn:hover{background:rgba(255,255,255,.12) !important}
+@media (max-width:1023px){.dnav{display:none !important}}
+@media (min-width:1024px){.hamb{display:none !important}.dnavbox{gap:0 30px !important}}
+@media (min-width:1024px) and (max-width:1199px){.dnavbox{gap:0 16px !important}.dlink{font-size:14px}.navgreet{display:none !important}}
+@media (max-width:680px){.topbar-logo{height:54px !important}}
+@media (max-width:1023px){
+.hdr{flex-wrap:nowrap !important;gap:0 8px !important}
+.topbar-logo{height:46px !important}
+.navgreet .greet{font-size:18px !important}
+.navgreet{min-width:0}
+.dnavbox{gap:0 4px !important}
+.globeic{display:none !important}
+.langbtn{padding:0 10px !important;min-height:38px !important;gap:6px !important}
+.menu-pop{position:fixed !important;left:12px !important;right:12px !important;top:68px !important;min-width:0 !important;width:auto !important;max-height:calc(100vh - 90px) !important}
+}
+@media (max-width:400px){.topbar-logo{height:40px !important}.navgreet .greet{font-size:16px !important}.langbtn span.lcode{display:none}}
+.dur-row{width:100%;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:9px 10px;margin-bottom:6px;border:1px solid #DCE9E1;border-radius:12px;font-size:14.5px;cursor:pointer;transition:background .2s ease,border-color .2s ease}
+.dur-row:hover{border-color:#356858}
+.bk-seg{flex:1;min-height:46px;border-radius:12px;border:1px solid #C3D6CB;font-size:15px;font-weight:600;cursor:pointer;transition:background .2s ease}
+.bk-step{width:44px;height:44px;border-radius:50%;border:1px solid #356858;background:#FFFFFF;color:#1F4D3F;font-size:24px;line-height:1;padding:0}
+.rv-in{width:100%;box-sizing:border-box;border:1px solid #C3D6CB;border-radius:14px;background:#FFFFFF;padding:12px 14px;font-family:inherit;font-size:16px;color:#1B2E24;margin-bottom:14px;outline:none}
+.rv-in:focus{border-color:#356858;box-shadow:0 0 0 3px rgba(53,104,88,.18)}
+.rv-star{width:40px;height:40px;border:none;background:transparent;font-size:30px;line-height:1;padding:0;cursor:pointer;transition:transform .15s ease}
+.rv-star:hover{transform:scale(1.15)}
+@media (max-width:400px){.topbar-logo{height:46px !important}}
+</style>
+
+</head>
+<body>
+<div id="app"></div>
+<template id="tpl">
+<div id="atas" style="font-family: 'Figtree', 'Noto Sans JP', system-ui, sans-serif; color: #1B2E24; background: #F3F7F2; line-height: 1.6">
+
+<!-- NAV (menempel di atas saat scroll) -->
+<div style="position: sticky; top: 0; z-index: 50; height: 0">
+<div style="position: absolute; left: 0; right: 0; top: 0; background: {{nav.bg}}; backdrop-filter: {{nav.blur}}; -webkit-backdrop-filter: {{nav.blur}}; border-bottom: 1px solid {{nav.bd}}; color: #FFFFFF; transition: background-color .3s ease, border-color .3s ease">
+<div style="max-width: 1160px; margin: 0 auto; padding: 4px 20px; box-sizing: border-box">
+<header class="hdr" style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0 32px">
+<a href="#atas" style="text-decoration: none; color: #FFFFFF; display: flex; align-items: center; gap: 14px; padding: 6px 0">
+<img class="topbar-logo" src="images/e9f4a5989ae89d70f9c2b9214a4bbc8f.png" alt="Logo Yurumy" style="height: 72px; width: auto; display: block">
+<div class="navgreet" style="display: flex; flex-direction: column; justify-content: center; line-height: 1.15">
+<div class="greet" style="font-family: 'Gochi Hand', 'Yomogi', cursive; font-weight: 400; font-size: 24px; color: #FFFFFF; -webkit-text-stroke: 0.6px #FFFFFF; letter-spacing: 0.02em; text-shadow: 0 1px 10px rgba(0,0,0,0.4); white-space: nowrap">{{greeting}}</div>
+<div style="margin-top: 3px; font-size: 11px; font-weight: 600; letter-spacing: 0.06em; color: #FFFFFF; white-space: nowrap; font-variant-numeric: tabular-nums">{{clock}} WIB (UTC+7)</div>
+</div>
+</a>
+<nav class="dnavbox" style="display: flex; flex-wrap: nowrap; align-items: center; gap: 0 12px">
+<a class="dlink dnav" href="#tentang">{{t.navAbout}}</a>
+<a class="dlink dnav" href="#perawatan">{{t.navServices}}</a>
+<a class="dlink dnav" href="#area">{{t.navArea}}</a>
+<div class="ddrop dnav">
+<button type="button" class="dlink" aria-haspopup="true">{{t.navLayanan}}<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"></path></svg></button>
+<div class="dmenu"><div class="dpanel">
+<button type="button" onClick="{{openOnsite}}">{{t.optOnsite}}</button>
+<button type="button" onClick="{{openHome}}">{{t.optHome}}</button>
+</div></div>
+</div>
+<a class="dlink dnav" href="#lokasi">{{t.navLocation}}</a>
+<a class="dlink dnav" href="#faq">{{t.navFaq}}</a>
+<div class="ddrop dnav">
+<button type="button" class="dlink" aria-haspopup="true">{{t.navJobs}}<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"></path></svg></button>
+<div class="dmenu"><div class="dpanel">
+<button type="button" onClick="{{openTherapist}}">{{t.optTherapist}}</button>
+<button type="button" onClick="{{openFranchise}}">{{t.optFranchise}}</button>
+</div></div>
+</div>
+
+<!-- Pilihan bahasa -->
+<div style="position: relative">
+<button type="button" class="langbtn" onClick="{{toggleLang}}" aria-haspopup="true" aria-expanded="{{langOpen}}" aria-label="{{t.langLabel}}" style="min-height: 44px; padding: 0 8px; display: flex; align-items: center; gap: 8px; background: transparent; border: none; color: #FFFFFF; font-size: 14px; font-weight: 600">
+<svg class="globeic" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M3 12h18"></path><path d="M12 3c2.6 2.6 3.9 5.6 3.9 9s-1.3 6.4-3.9 9c-2.6-2.6-3.9-5.6-3.9-9S9.4 5.6 12 3z"></path></svg>
+<span style="width: 22px; height: 22px; border-radius: 50%; overflow: hidden; display: inline-block; flex: none; border: 1px solid rgba(255,255,255,0.45); box-sizing: border-box">
+<sc-if value="{{isId}}" hint-placeholder-val="{{ true }}"><svg viewBox="0 0 30 20" preserveAspectRatio="xMidYMid slice" width="100%" height="100%" aria-hidden="true" style="display: block"><rect width="30" height="10" fill="#E70011"></rect><rect y="10" width="30" height="10" fill="#FFFFFF"></rect></svg></sc-if>
+<sc-if value="{{isEn}}" hint-placeholder-val="{{ false }}"><svg viewBox="0 0 30 20" preserveAspectRatio="xMidYMid slice" width="100%" height="100%" aria-hidden="true" style="display: block"><rect width="30" height="20" fill="#012169"></rect><path d="M0 0L30 20M30 0L0 20" stroke="#FFFFFF" stroke-width="4"></path><path d="M0 0L30 20M30 0L0 20" stroke="#C8102E" stroke-width="1.6"></path><path d="M15 0V20M0 10H30" stroke="#FFFFFF" stroke-width="6"></path><path d="M15 0V20M0 10H30" stroke="#C8102E" stroke-width="3.6"></path></svg></sc-if>
+<sc-if value="{{isJa}}" hint-placeholder-val="{{ false }}"><svg viewBox="0 0 30 20" preserveAspectRatio="xMidYMid slice" width="100%" height="100%" aria-hidden="true" style="display: block"><rect width="30" height="20" fill="#FFFFFF"></rect><circle cx="15" cy="10" r="6" fill="#BC002D"></circle></svg></sc-if>
+</span>
+<span class="lcode">{{t.code}}</span>
+<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"></path></svg>
+</button>
+<sc-if value="{{langOpen}}" hint-placeholder-val="{{ false }}">
+<div style="position: absolute; right: 0; top: calc(100% + 10px); min-width: 210px; background: rgba(21,58,46,0.96); border: 1px solid rgba(255,255,255,0.18); border-radius: 16px; padding: 8px; box-sizing: border-box; z-index: 60">
+<button type="button" onClick="{{pickId}}" style="width: 100%; min-height: 44px; padding: 0 12px; display: flex; align-items: center; gap: 12px; border: none; border-radius: 10px; background: {{bgId}}; color: #FFFFFF; font-size: 15px; text-align: left">
+<span style="width: 24px; height: 24px; border-radius: 50%; overflow: hidden; display: inline-block; flex: none; border: 1px solid rgba(255,255,255,0.45); box-sizing: border-box"><svg viewBox="0 0 30 20" preserveAspectRatio="xMidYMid slice" width="100%" height="100%" aria-hidden="true" style="display: block"><rect width="30" height="10" fill="#E70011"></rect><rect y="10" width="30" height="10" fill="#FFFFFF"></rect></svg></span>
+<span style="flex: 1">Indonesia</span><span style="font-size: 13px; color: #C3D6CB">ID</span>
+</button>
+<button type="button" onClick="{{pickEn}}" style="width: 100%; min-height: 44px; padding: 0 12px; display: flex; align-items: center; gap: 12px; border: none; border-radius: 10px; background: {{bgEn}}; color: #FFFFFF; font-size: 15px; text-align: left">
+<span style="width: 24px; height: 24px; border-radius: 50%; overflow: hidden; display: inline-block; flex: none; border: 1px solid rgba(255,255,255,0.45); box-sizing: border-box"><svg viewBox="0 0 30 20" preserveAspectRatio="xMidYMid slice" width="100%" height="100%" aria-hidden="true" style="display: block"><rect width="30" height="20" fill="#012169"></rect><path d="M0 0L30 20M30 0L0 20" stroke="#FFFFFF" stroke-width="4"></path><path d="M0 0L30 20M30 0L0 20" stroke="#C8102E" stroke-width="1.6"></path><path d="M15 0V20M0 10H30" stroke="#FFFFFF" stroke-width="6"></path><path d="M15 0V20M0 10H30" stroke="#C8102E" stroke-width="3.6"></path></svg></span>
+<span style="flex: 1">English</span><span style="font-size: 13px; color: #C3D6CB">ENG</span>
+</button>
+<button type="button" onClick="{{pickJa}}" style="width: 100%; min-height: 44px; padding: 0 12px; display: flex; align-items: center; gap: 12px; border: none; border-radius: 10px; background: {{bgJa}}; color: #FFFFFF; font-size: 15px; text-align: left">
+<span style="width: 24px; height: 24px; border-radius: 50%; overflow: hidden; display: inline-block; flex: none; border: 1px solid rgba(255,255,255,0.45); box-sizing: border-box"><svg viewBox="0 0 30 20" preserveAspectRatio="xMidYMid slice" width="100%" height="100%" aria-hidden="true" style="display: block"><rect width="30" height="20" fill="#FFFFFF"></rect><circle cx="15" cy="10" r="6" fill="#BC002D"></circle></svg></span>
+<span style="flex: 1">日本語</span><span style="font-size: 13px; color: #C3D6CB">JPN</span>
+</button>
+</div>
+</sc-if>
+</div>
+
+<!-- Tombol garis (menu) -->
+<div class="hamb" style="position: relative">
+<button type="button" onClick="{{toggleMenu}}" aria-haspopup="true" aria-expanded="{{menuOpen}}" aria-label="{{t.menuLabel}}" style="width: 44px; height: 44px; display: flex; align-items: center; justify-content: center; background: transparent; border: none; padding: 0">
+<svg width="28" height="28" viewBox="0 0 28 28" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 8h22"></path><path d="M3 14h22"></path><path d="M3 20h22"></path></svg>
+</button>
+<sc-if value="{{menuOpen}}" hint-placeholder-val="{{ false }}">
+<div class="menu-pop" style="position: absolute; right: 0; top: calc(100% + 10px); min-width: 250px; transform-origin: top right; max-height: calc(100vh - 120px); overflow-y: auto; background: rgba(21,58,46,0.96); border: 1px solid rgba(255,255,255,0.18); border-radius: 16px; padding: 8px; box-sizing: border-box; z-index: 60; display: flex; flex-direction: column">
+<a href="#tentang" onClick="{{closeAll}}" style="color: #FFFFFF; text-decoration: none; font-size: 16px; padding: 0 14px; min-height: 46px; display: flex; align-items: center; border-radius: 10px">{{t.navAbout}}</a>
+<a href="#perawatan" onClick="{{closeAll}}" style="color: #FFFFFF; text-decoration: none; font-size: 16px; padding: 0 14px; min-height: 46px; display: flex; align-items: center; border-radius: 10px">{{t.navServices}}</a>
+<a href="#area" onClick="{{closeAll}}" style="color: #FFFFFF; text-decoration: none; font-size: 16px; padding: 0 14px; min-height: 46px; display: flex; align-items: center; border-radius: 10px">{{t.navArea}}</a>
+<button type="button" onClick="{{toggleLayanan}}" aria-expanded="{{subLayanan}}" style="width: 100%; min-height: 46px; padding: 0 14px; display: flex; align-items: center; justify-content: space-between; gap: 12px; background: transparent; border: none; border-radius: 10px; color: #FFFFFF; font-size: 16px; text-align: left"><span>{{t.navLayanan}}</span><span aria-hidden="true" style="font-size: 20px; line-height: 1">{{signLayanan}}</span></button>
+<sc-if value="{{subLayanan}}" hint-placeholder-val="{{ false }}">
+<button type="button" onClick="{{openOnsite}}" style="width: 100%; min-height: 44px; padding: 0 14px 0 30px; display: flex; align-items: center; background: transparent; border: none; border-radius: 10px; color: #DCE9E1; font-size: 15px; text-align: left">{{t.optOnsite}}</button>
+<button type="button" onClick="{{openHome}}" style="width: 100%; min-height: 44px; padding: 0 14px 0 30px; display: flex; align-items: center; background: transparent; border: none; border-radius: 10px; color: #DCE9E1; font-size: 15px; text-align: left">{{t.optHome}}</button>
+</sc-if>
+<a href="#lokasi" onClick="{{closeAll}}" style="color: #FFFFFF; text-decoration: none; font-size: 16px; padding: 0 14px; min-height: 46px; display: flex; align-items: center; border-radius: 10px">{{t.navLocation}}</a>
+<a href="#faq" onClick="{{closeAll}}" style="color: #FFFFFF; text-decoration: none; font-size: 16px; padding: 0 14px; min-height: 46px; display: flex; align-items: center; border-radius: 10px">{{t.navFaq}}</a>
+<button type="button" onClick="{{toggleJobs}}" aria-expanded="{{subJobs}}" style="width: 100%; min-height: 46px; padding: 0 14px; display: flex; align-items: center; justify-content: space-between; gap: 12px; background: transparent; border: none; border-radius: 10px; color: #FFFFFF; font-size: 16px; text-align: left"><span>{{t.navJobs}}</span><span aria-hidden="true" style="font-size: 20px; line-height: 1">{{signJobs}}</span></button>
+<sc-if value="{{subJobs}}" hint-placeholder-val="{{ false }}">
+<button type="button" onClick="{{openTherapist}}" style="width: 100%; min-height: 44px; padding: 0 14px 0 30px; display: flex; align-items: center; background: transparent; border: none; border-radius: 10px; color: #DCE9E1; font-size: 15px; text-align: left">{{t.optTherapist}}</button>
+<button type="button" onClick="{{openFranchise}}" style="width: 100%; min-height: 44px; padding: 0 14px 0 30px; display: flex; align-items: center; background: transparent; border: none; border-radius: 10px; color: #DCE9E1; font-size: 15px; text-align: left">{{t.optFranchise}}</button>
+</sc-if>
+</div>
+</sc-if>
+</div>
+</nav>
+</header>
+</div>
+</div>
+</div>
+
+<!-- HERO -->
+<section style="background: #1F4D3F; color: #F3F7F2; overflow: hidden; position: relative">
+<div class="hero-photo" style="position: absolute; inset: 0; filter: {{phase.filter}}"></div>
+<sc-if value="{{phase.stars}}" hint-placeholder-val="{{ false }}">
+<div class="hero-night" style="position: absolute; inset: 0"></div>
+</sc-if>
+<div style="position: absolute; inset: 0; background: {{phase.scrim}}"></div>
+<div style="position: relative; max-width: 1160px; margin: 0 auto; padding: 200px 20px 52px; box-sizing: border-box; min-height: 560px; display: flex; flex-direction: column; justify-content: flex-end; align-items: center; text-align: center">
+</div>
+</section>
+
+<!-- NILAI -->
+<section style="background: #FFFFFF; border-bottom: 1px solid #D3E0D7">
+<div style="max-width: 1160px; margin: 0 auto; padding: 20px 20px; box-sizing: border-box; display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); column-gap: 48px">
+<div style="display: flex; align-items: center; gap: 12px; padding: 16px 4px; border-bottom: 1px solid #D3E0D7"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#356858" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><path d="M4 12.5l5 5L20 6.5"></path></svg><div style="font-family: 'Shippori Mincho', serif; font-weight: 700; font-size: 19px; color: #1B2E24">{{t.c1}}</div></div>
+<div style="display: flex; align-items: center; gap: 12px; padding: 16px 4px; border-bottom: 1px solid #D3E0D7"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#356858" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><path d="M4 12.5l5 5L20 6.5"></path></svg><div style="font-family: 'Shippori Mincho', serif; font-weight: 700; font-size: 19px; color: #1B2E24">{{adCityTitle}}</div></div>
+<div style="display: flex; align-items: center; gap: 12px; padding: 16px 4px; border-bottom: 1px solid #D3E0D7"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#356858" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><path d="M4 12.5l5 5L20 6.5"></path></svg><div style="font-family: 'Shippori Mincho', serif; font-weight: 700; font-size: 19px; color: #1B2E24">{{t.c3}}</div></div>
+<div style="display: flex; align-items: center; gap: 12px; padding: 16px 4px; border-bottom: 1px solid #D3E0D7"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#356858" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><path d="M4 12.5l5 5L20 6.5"></path></svg><div style="font-family: 'Shippori Mincho', serif; font-weight: 700; font-size: 19px; color: #1B2E24">{{t.c4}}</div></div>
+<div style="display: flex; align-items: center; gap: 12px; padding: 16px 4px; border-bottom: 1px solid #D3E0D7"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#356858" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><path d="M4 12.5l5 5L20 6.5"></path></svg><div style="font-family: 'Shippori Mincho', serif; font-weight: 700; font-size: 19px; color: #1B2E24">{{t.c5}}</div></div>
+</div>
+</section>
+
+<!-- TENTANG -->
+<section id="tentang" style="padding: 96px 20px">
+<div class="about-card" style="max-width: 1160px; margin: 0 auto; box-sizing: border-box; position: relative; overflow: hidden; border-radius: 36px; background: #1F4D3F; min-height: 560px; display: flex; align-items: center">
+<img class="about-photo" src="images/82f41b29e3c1f4fc5bfa97bd0c169df3.jpg" alt="Tim Yurumy">
+<div class="about-shade"></div>
+<button type="button" class="about-hit" onClick="{{openAbout}}" aria-label="{{t.zoom}}"></button>
+<div class="about-text">
+<h2 style="font-family: 'Shippori Mincho', serif; font-weight: 700; font-size: clamp(30px, 4.4vw, 48px); line-height: 1.15; margin: 0 0 28px; color: #FFFFFF">{{t.aboutTitle}}</h2>
+<p class="about-p">{{t.aboutP1}}</p>
+<p class="about-p">{{t.aboutP2}}</p>
+<p class="about-p">{{t.aboutP3}}</p>
+</div>
+</div>
+</section>
+
+<!-- PERAWATAN -->
+<section id="perawatan" style="padding: 96px 20px; background: #DCE9E1">
+<div style="max-width: 1160px; margin: 0 auto; box-sizing: border-box">
+<h2 style="font-family: 'Shippori Mincho', serif; font-weight: 700; font-size: clamp(30px, 4.4vw, 48px); line-height: 1.15; margin: 0 0 48px; max-width: 720px">{{t.svcTitle}}</h2>
+<div class="svc-grid" style="display: flex; flex-wrap: wrap; gap: 20px">
+<sc-for list="{{cards}}" as="c" hint-placeholder-count="4">
+<button type="button" class="svc-card" onClick="{{c.open}}" aria-label="{{c.zoomLabel}}" style="flex: 1 1 240px; min-width: 0; position: relative; aspect-ratio: 3 / 4.15; padding: 0; margin: 0; border: none; border-radius: 26px; overflow: hidden; background: #1F4D3F; cursor: pointer; text-align: center; color: #FFFFFF">
+<div class="photo-wrap" style="position: absolute; left: 0; top: 0; right: 0; bottom: 0">
+<sc-if value="{{c.hasPhoto}}" hint-placeholder-val="{{ false }}">
+<img class="photo-img" src="{{c.photo}}" alt="" style="width: 100%; height: 100%; object-fit: cover; display: block">
+</sc-if>
+<sc-if value="{{c.noPhoto}}" hint-placeholder-val="{{ true }}">
+<div style="width: 100%; height: 100%; background: linear-gradient(160deg, #356858 0%, #1F4D3F 100%); display: flex; align-items: flex-start; justify-content: center; padding: 28px 16px; box-sizing: border-box; font-size: 14px; color: #C3D6CB">{{c.soon}}</div>
+</sc-if>
+</div>
+<div style="position: absolute; left: 0; top: 0; right: 0; bottom: 0; background: linear-gradient(180deg, rgba(10,26,20,0) 45%, rgba(10,26,20,0.82) 100%)"></div>
+<div style="position: absolute; left: 18px; right: 18px; bottom: 24px">
+<div style="font-family: 'Shippori Mincho', serif; font-weight: 700; font-size: 26px; line-height: 1.2">{{c.title}}</div>
+</div>
+</button>
+</sc-for>
+<div style="flex: 1 1 240px; min-width: 0" aria-hidden="true"></div>
+</div>
+</div>
+</section>
+
+<!-- AREA LAYANAN -->
+<section id="area" style="padding: 96px 20px; background: #F3F7F2">
+<div style="max-width: 1160px; margin: 0 auto; box-sizing: border-box">
+<h2 style="font-family: 'Shippori Mincho', serif; font-weight: 700; font-size: clamp(30px, 4.4vw, 48px); line-height: 1.15; margin: 0 0 14px; max-width: 720px">{{t.areaTitle}}</h2>
+<p style="margin: 0 0 40px; font-size: 17px; color: #4C6558; max-width: 640px">{{t.areaSub}}</p>
+<div style="display: flex; flex-wrap: wrap; gap: 20px">
+<sc-for list="{{regions}}" as="r" hint-placeholder-count="2">
+<div style="flex: 1 1 240px; min-width: 0; background: #FFFFFF; border-radius: 20px; padding: 20px 18px 14px; box-sizing: border-box; box-shadow: 0 1px 2px rgba(31,77,63,0.05)">
+<div style="font-weight: 700; font-size: 17px; padding-bottom: 12px; border-bottom: 1px solid #D3E0D7; margin-bottom: 8px">{{r.title}}</div>
+<sc-if value="{{r.s1.on}}" hint-placeholder-val="{{ true }}">
+<button type="button" class="city-btn" onClick="{{r.s1.open}}"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.500"></path></svg><span>{{r.s1.name}}</span></button>
+</sc-if>
+<sc-if value="{{r.s2.on}}" hint-placeholder-val="{{ true }}">
+<button type="button" class="city-btn" onClick="{{r.s2.open}}"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.500"></path></svg><span>{{r.s2.name}}</span></button>
+</sc-if>
+<sc-if value="{{r.s3.on}}" hint-placeholder-val="{{ false }}">
+<button type="button" class="city-btn" onClick="{{r.s3.open}}"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.500"></path></svg><span>{{r.s3.name}}</span></button>
+</sc-if>
+<sc-if value="{{r.s4.on}}" hint-placeholder-val="{{ false }}">
+<button type="button" class="city-btn" onClick="{{r.s4.open}}"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.500"></path></svg><span>{{r.s4.name}}</span></button>
+</sc-if>
+<sc-if value="{{r.s5.on}}" hint-placeholder-val="{{ false }}">
+<button type="button" class="city-btn" onClick="{{r.s5.open}}"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.500"></path></svg><span>{{r.s5.name}}</span></button>
+</sc-if>
+<sc-if value="{{r.s6.on}}" hint-placeholder-val="{{ false }}">
+<button type="button" class="city-btn" onClick="{{r.s6.open}}"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.500"></path></svg><span>{{r.s6.name}}</span></button>
+</sc-if>
+<sc-if value="{{r.s7.on}}" hint-placeholder-val="{{ false }}">
+<button type="button" class="city-btn" onClick="{{r.s7.open}}"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.500"></path></svg><span>{{r.s7.name}}</span></button>
+</sc-if>
+<sc-if value="{{r.s8.on}}" hint-placeholder-val="{{ false }}">
+<button type="button" class="city-btn" onClick="{{r.s8.open}}"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.500"></path></svg><span>{{r.s8.name}}</span></button>
+</sc-if>
+<sc-if value="{{r.s9.on}}" hint-placeholder-val="{{ false }}">
+<button type="button" class="city-btn" onClick="{{r.s9.open}}"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.500"></path></svg><span>{{r.s9.name}}</span></button>
+</sc-if>
+<sc-if value="{{r.s10.on}}" hint-placeholder-val="{{ false }}">
+<button type="button" class="city-btn" onClick="{{r.s10.open}}"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.500"></path></svg><span>{{r.s10.name}}</span></button>
+</sc-if>
+<sc-if value="{{r.s11.on}}" hint-placeholder-val="{{ false }}">
+<button type="button" class="city-btn" onClick="{{r.s11.open}}"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.500"></path></svg><span>{{r.s11.name}}</span></button>
+</sc-if>
+<sc-if value="{{r.s12.on}}" hint-placeholder-val="{{ false }}">
+<button type="button" class="city-btn" onClick="{{r.s12.open}}"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.500"></path></svg><span>{{r.s12.name}}</span></button>
+</sc-if>
+<sc-if value="{{r.s13.on}}" hint-placeholder-val="{{ false }}">
+<button type="button" class="city-btn" onClick="{{r.s13.open}}"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.500"></path></svg><span>{{r.s13.name}}</span></button>
+</sc-if>
+<sc-if value="{{r.s14.on}}" hint-placeholder-val="{{ false }}">
+<button type="button" class="city-btn" onClick="{{r.s14.open}}"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.500"></path></svg><span>{{r.s14.name}}</span></button>
+</sc-if>
+<sc-if value="{{r.s15.on}}" hint-placeholder-val="{{ false }}">
+<button type="button" class="city-btn" onClick="{{r.s15.open}}"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.500"></path></svg><span>{{r.s15.name}}</span></button>
+</sc-if>
+<sc-if value="{{r.s16.on}}" hint-placeholder-val="{{ false }}">
+<button type="button" class="city-btn" onClick="{{r.s16.open}}"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.500"></path></svg><span>{{r.s16.name}}</span></button>
+</sc-if>
+</div>
+</sc-for>
+<div style="flex: 2 1 240px; min-width: 0" aria-hidden="true"></div>
+</div>
+<p style="margin: 28px 0 0; font-size: 15px; color: #4C6558">{{t.areaNote}} <a href="https://wa.me/6285799672491" style="color: #1F4D3F; font-weight: 600">WhatsApp</a></p>
+</div>
+</section>
+
+<!-- TESTIMONI -->
+<section id="ulasan" style="padding: 96px 20px; background: #FFFFFF">
+<div style="max-width: 1160px; margin: 0 auto; box-sizing: border-box">
+<h2 style="font-family: 'Shippori Mincho', serif; font-weight: 700; font-size: clamp(28px, 4vw, 44px); line-height: 1.2; margin: 0 0 20px; max-width: 820px">{{t.testiTitle}}</h2>
+<div style="max-width: 560px; background: #F3F7F2; border: 1px solid #D3E0D7; border-radius: 22px; padding: 24px; box-sizing: border-box; margin-bottom: 40px">
+<div style="font-size: 18px; font-weight: 600; margin-bottom: 14px">{{t.reviewCta}}</div>
+<input class="rv-in" type="text" value="{{rvName}}" onInput="{{onName}}" placeholder="{{t.formName}}" maxlength="40" aria-label="{{t.formName}}">
+<div style="display: flex; align-items: center; flex-wrap: wrap; gap: 4px 12px; margin-bottom: 8px"><span style="font-size: 15px; color: #4C6558">{{t.formRating}}</span>
+<div style="display: flex">
+<sc-for list="{{starBtns}}" as="sb" hint-placeholder-count="5">
+<button type="button" class="rv-star" onClick="{{sb.pick}}" aria-label="{{sb.label}}" style="color: {{sb.color}}">★</button>
+</sc-for>
+</div></div>
+<textarea class="rv-in" rows="4" value="{{rvText}}" onInput="{{onText}}" placeholder="{{t.formText}}" maxlength="400" aria-label="{{t.formText}}" style="resize: vertical"></textarea>
+<sc-if value="{{rvMsg}}" hint-placeholder-val="{{ false }}"><div style="font-size: 14px; color: #1F4D3F; font-weight: 600; margin-bottom: 12px">{{rvMsg}}</div></sc-if>
+<button type="button" onClick="{{sendReview}}" style="min-height: 48px; padding: 0 30px; border-radius: 999px; border: none; background: #1F4D3F; color: #FFFFFF; font-weight: 600; font-size: 16px">{{t.formSend}}</button>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 20px">
+<sc-for list="{{reviews}}" as="rv" hint-placeholder-count="1">
+<figure style="flex: 1 1 280px; max-width: 380px; min-width: 0; margin: 0; background: #F3F7F2; border: 1px solid #D3E0D7; border-radius: 22px; padding: 24px; box-sizing: border-box">
+<div style="display: flex; align-items: center; gap: 14px; margin-bottom: 14px">
+<div aria-hidden="true" style="width: 46px; height: 46px; border-radius: 50%; background: #356858; color: #FFFFFF; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 18px; flex: none">{{rv.initial}}</div>
+<div style="min-width: 0"><figcaption style="font-weight: 700; font-size: 17px; line-height: 1.2">{{rv.name}}</figcaption>
+<div style="font-size: 18px; letter-spacing: 2px; color: #E0A526; line-height: 1.3" aria-label="{{rv.label}}">{{rv.stars}}<span style="color: #BFD0C6">{{rv.rest}}</span></div></div>
+</div>
+<blockquote style="margin: 0; font-size: 16px; color: #1B2E24">{{rv.text}}</blockquote>
+<sc-if value="{{rv.sample}}" hint-placeholder-val="{{ true }}"><div style="margin-top: 14px; font-size: 12px; color: #4C6558; letter-spacing: 0.08em; text-transform: uppercase">{{t.reviewSample}}</div></sc-if>
+</figure>
+</sc-for>
+</div>
+</div>
+</section>
+
+<!-- LOKASI -->
+<section id="lokasi" style="padding: 96px 20px; background: #DCE9E1">
+<div style="max-width: 1160px; margin: 0 auto; box-sizing: border-box; display: flex; flex-wrap: wrap; gap: 40px 64px; align-items: stretch">
+<div style="flex: 1 1 340px; min-width: 0">
+<h2 style="font-family: 'Shippori Mincho', serif; font-weight: 700; font-size: clamp(30px, 4.4vw, 48px); line-height: 1.15; margin: 0 0 32px">{{t.locTitle}}</h2>
+<div style="display: flex; gap: 16px; margin-bottom: 24px">
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1B2E24" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none; margin-top: 3px"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"></path><circle cx="12" cy="9.5" r="2.5"></circle></svg>
+<div><div style="font-weight: 600">{{t.addrLabel}}</div><div style="color: #4C6558">{{t.addr}}</div></div>
+</div>
+<div style="display: flex; gap: 16px; margin-bottom: 24px">
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1B2E24" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none; margin-top: 3px"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l3 2"></path></svg>
+<div><div style="font-weight: 600">{{t.hoursLabel}}</div><div style="color: #4C6558">{{t.hours}}</div></div>
+</div>
+<a href="https://wa.me/6285799672491" style="min-height: 50px; padding: 0 30px; border-radius: 999px; background: #1F4D3F; color: #FFFFFF; font-weight: 600; font-size: 16px; text-decoration: none; display: inline-flex; align-items: center; gap: 10px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8.500 8.500 0 0 1-12.600 7.400L3 21l1.600-5.200A8.500 8.500 0 1 1 21 12z"></path></svg>{{t.adminBtn}}</a>
+</div>
+<a href="https://www.google.com/maps/search/?api=1&amp;query=-6.996519292993523,110.45260660801382" aria-label="{{t.mapText}}" style="flex: 1 1 380px; min-width: 0; min-height: 320px; position: relative; display: block; border-radius: 24px; overflow: hidden; background: #DCE9E1; text-decoration: none">
+<img src="images/c10a0ad602cf32ccaacceb3f59040270.jpg" alt="{{t.mapText}}" style="position: absolute; left: 0; top: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 45%; display: block">
+<div style="position: absolute; left: 0; right: 0; bottom: 0; padding: 40px 20px 18px; background: linear-gradient(180deg, rgba(10,26,20,0) 0%, rgba(10,26,20,0.82) 100%); color: #FFFFFF">
+<div style="font-family: 'Shippori Mincho', serif; font-weight: 700; font-size: 20px; line-height: 1.2">{{t.mapText}}</div>
+<div style="font-size: 14px; margin-top: 4px; color: #DCE9E1">{{t.addr}}</div>
+</div>
+</a>
+</div>
+</section>
+
+<!-- KONTAK -->
+<section id="kontak" style="padding: 96px 20px; background: #1F4D3F; color: #F3F7F2; text-align: center">
+<div style="max-width: 720px; margin: 0 auto; box-sizing: border-box">
+<h2 style="font-family: 'Shippori Mincho', serif; font-weight: 700; font-size: clamp(32px, 5vw, 56px); line-height: 1.15; margin: 0 0 20px">{{t.ctaTitle}}</h2>
+<p style="font-size: 18px; color: #CFDDD3; margin: 0 0 36px">{{t.ctaText}}</p>
+<a href="https://wa.me/6285799672491" style="background: {{accent}}; color: #1B2E24; text-decoration: none; font-weight: 600; font-size: 17px; padding: 16px 36px; border-radius: 999px; display: inline-block">{{t.ctaBtn}}</a>
+</div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" style="padding: 96px 20px; background: #FFFFFF">
+<div style="max-width: 1160px; margin: 0 auto; box-sizing: border-box; display: flex; flex-wrap: wrap; gap: 40px 72px; align-items: flex-start">
+<div style="flex: 1 1 300px; min-width: 0">
+<div style="font-size: 14px; letter-spacing: 0.16em; text-transform: uppercase; color: #4C6558; margin-bottom: 16px">{{t.faqEyebrow}}</div>
+<h2 style="font-family: 'Shippori Mincho', serif; font-weight: 700; font-size: clamp(24px, 3vw, 32px); line-height: 1.2; margin: 0">{{t.faqTitle}}</h2>
+</div>
+<div style="flex: 1 1 520px; min-width: 0; border-top: 1px solid #1B2E24">
+<sc-for list="{{faqs}}" as="f" hint-placeholder-count="4">
+<div style="border-bottom: 1px solid #D3E0D7">
+<button type="button" onClick="{{f.toggle}}" aria-expanded="{{f.open}}" style="width: 100%; min-height: 56px; padding: 12px 0; display: flex; align-items: center; justify-content: space-between; gap: 20px; background: transparent; border: none; text-align: left; color: #1B2E24; font-family: 'Figtree', system-ui, sans-serif; font-weight: 600; font-size: 15px; line-height: 1.45">
+<span style="flex: 1; min-width: 0">{{f.q}}</span>
+<span aria-hidden="true" style="flex: none; width: 28px; height: 28px; border-radius: 50%; border: 1px solid #8DA898; display: flex; align-items: center; justify-content: center; font-family: 'Figtree', system-ui, sans-serif; font-weight: 400; font-size: 18px; line-height: 1">{{f.sign}}</span>
+</button>
+<sc-if value="{{f.open}}" hint-placeholder-val="{{ false }}">
+<p style="margin: 0; padding: 0 52px 18px 0; font-size: 14px; line-height: 1.65; color: #4C6558">{{f.a}}</p>
+</sc-if>
+</div>
+</sc-for>
+</div>
+</div>
+</section>
+
+<!-- FOOTER -->
+<footer style="background: #153A2E; color: #A9C2B3; padding: 32px 20px; box-sizing: border-box">
+<div style="max-width: 1160px; margin: 0 auto; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px 32px; font-size: 14px">
+<div>© 2026 Yurumy Family Massage &amp; Reflexology</div>
+<div style="display: flex; flex-wrap: wrap; gap: 0 24px">
+<a href="#tentang" style="color: #A9C2B3; text-decoration: none; padding: 10px 0; display: inline-block">{{t.navAbout}}</a>
+<a href="#perawatan" style="color: #A9C2B3; text-decoration: none; padding: 10px 0; display: inline-block">{{t.navServices}}</a>
+<a href="#lokasi" style="color: #A9C2B3; text-decoration: none; padding: 10px 0; display: inline-block">{{t.navLocation}}</a>
+</div>
+</div>
+</footer>
+
+<!-- HALAMAN KOTA -->
+<sc-if value="{{cityOpen}}" hint-placeholder-val="{{ false }}">
+<div style="position: fixed; left: 0; top: 0; right: 0; bottom: 0; z-index: 120; background: #F3F7F2; color: #1B2E24; overflow-y: auto">
+<div style="position: sticky; top: 0; z-index: 2; background: rgba(255,255,255,0.94); border-bottom: 1px solid #D3E0D7; backdrop-filter: blur(10px)">
+<div style="max-width: 1160px; margin: 0 auto; padding: 8px 20px; box-sizing: border-box; display: flex; align-items: center; justify-content: space-between; gap: 16px">
+<span style="font-family: 'Shippori Mincho', serif; font-weight: 700; font-size: 22px; letter-spacing: 0.04em; color: #1F4D3F">Yurumy</span>
+<button type="button" onClick="{{closeCity}}" style="min-height: 44px; padding: 0 20px; border-radius: 999px; border: 1px solid #1B2E24; background: transparent; color: #1B2E24; font-weight: 600; font-size: 15px">{{t.cityBack}}</button>
+</div>
+</div>
+<div style="max-width: 1160px; margin: 0 auto; padding: 48px 20px 80px; box-sizing: border-box">
+<h1 style="font-family: 'Shippori Mincho', serif; font-weight: 700; font-size: clamp(28px, 4vw, 44px); line-height: 1.15; margin: 0 0 12px">{{cityTitle}}</h1>
+<p style="margin: 0 0 36px; font-size: 17px; color: #4C6558; max-width: 640px">{{t.cityIntro}}</p>
+<div style="display: flex; flex-wrap: wrap; gap: 20px">
+<sc-for list="{{cityCards}}" as="c" hint-placeholder-count="4">
+<div style="flex: 1 1 250px; min-width: 0; max-width: 100%; background: #FFFFFF; border-radius: 22px; overflow: hidden; display: flex; flex-direction: column; box-shadow: 0 1px 3px rgba(31,77,63,0.08)">
+<sc-if value="{{c.hasPhoto}}" hint-placeholder-val="{{ true }}">
+<img src="{{c.photo}}" alt="{{c.title}}" style="width: 100%; height: 190px; object-fit: cover; display: block">
+</sc-if>
+<sc-if value="{{c.noPhoto}}" hint-placeholder-val="{{ false }}">
+<div style="width: 100%; height: 190px; background: linear-gradient(160deg, #356858 0%, #1F4D3F 100%); display: flex; align-items: flex-start; justify-content: center; padding: 20px 16px; box-sizing: border-box; font-size: 14px; color: #C3D6CB">{{c.soon}}</div>
+</sc-if>
+<div style="padding: 20px 20px 22px; display: flex; flex-direction: column; flex: 1">
+<div style="font-family: 'Shippori Mincho', serif; font-weight: 700; font-size: 22px; line-height: 1.2; margin-bottom: 8px">{{c.title}}</div>
+<p style="margin: 0 0 14px; font-size: 14.500px; color: #4C6558">{{c.text}}</p>
+<div style="border-top: 1px solid #DCE9E1; padding-top: 10px; margin-bottom: 16px; flex: 1">
+<div style="font-size: 13px; color: #4C6558; margin-bottom: 6px">{{t.bkPickDur}}</div>
+<sc-if value="{{c.r1.on}}" hint-placeholder-val="{{ true }}">
+<button type="button" class="dur-row" onClick="{{c.r1.pick}}" aria-pressed="{{c.r1.sel}}" style="background: {{c.r1.bg}}; border-color: {{c.r1.bd}}"><span style="display: flex; align-items: center; gap: 8px; min-width: 0"><span aria-hidden="true" style="width: 16px; height: 16px; border-radius: 50%; border: 2px solid #356858; box-sizing: border-box; background: {{c.r1.dot}}; flex: none"></span><span style="color: #1B2E24; text-align: left">{{c.r1.label}}</span></span><span style="font-weight: 700; white-space: nowrap">{{c.r1.price}}</span></button>
+</sc-if>
+<sc-if value="{{c.r2.on}}" hint-placeholder-val="{{ true }}">
+<button type="button" class="dur-row" onClick="{{c.r2.pick}}" aria-pressed="{{c.r2.sel}}" style="background: {{c.r2.bg}}; border-color: {{c.r2.bd}}"><span style="display: flex; align-items: center; gap: 8px; min-width: 0"><span aria-hidden="true" style="width: 16px; height: 16px; border-radius: 50%; border: 2px solid #356858; box-sizing: border-box; background: {{c.r2.dot}}; flex: none"></span><span style="color: #1B2E24; text-align: left">{{c.r2.label}}</span></span><span style="font-weight: 700; white-space: nowrap">{{c.r2.price}}</span></button>
+</sc-if>
+<sc-if value="{{c.r3.on}}" hint-placeholder-val="{{ false }}">
+<button type="button" class="dur-row" onClick="{{c.r3.pick}}" aria-pressed="{{c.r3.sel}}" style="background: {{c.r3.bg}}; border-color: {{c.r3.bd}}"><span style="display: flex; align-items: center; gap: 8px; min-width: 0"><span aria-hidden="true" style="width: 16px; height: 16px; border-radius: 50%; border: 2px solid #356858; box-sizing: border-box; background: {{c.r3.dot}}; flex: none"></span><span style="color: #1B2E24; text-align: left">{{c.r3.label}}</span></span><span style="font-weight: 700; white-space: nowrap">{{c.r3.price}}</span></button>
+</sc-if>
+</div>
+<button type="button" onClick="{{c.book}}" style="min-height: 48px; box-sizing: border-box; border-radius: 999px; border: none; background: #1F4D3F; color: #FFFFFF; font-weight: 600; font-size: 16px; display: flex; align-items: center; justify-content: center">{{t.orderNow}}</button>
+</div>
+</div>
+</sc-for>
+</div>
+</div>
+</div>
+</sc-if>
+
+<!-- PEMESANAN -->
+<sc-if value="{{bkOpen}}" hint-placeholder-val="{{ false }}">
+<div style="position: fixed; left: 0; top: 0; right: 0; bottom: 0; z-index: 140; background: #F3F7F2; color: #1B2E24; overflow-y: auto">
+<div style="position: sticky; top: 0; z-index: 3; background: rgba(255,255,255,0.95); border-bottom: 1px solid #D3E0D7">
+<div style="max-width: 760px; margin: 0 auto; padding: 8px 20px; box-sizing: border-box; display: flex; align-items: center; justify-content: space-between; gap: 12px">
+<div style="min-width: 0"><div style="font-family: 'Shippori Mincho', serif; font-weight: 700; font-size: 20px; line-height: 1.2">{{bkHeading}}</div><div style="font-size: 13px; color: #4C6558">{{bkCityLine}}</div></div>
+<button type="button" onClick="{{bkClose}}" style="min-height: 44px; padding: 0 18px; border-radius: 999px; border: 1px solid #1B2E24; background: transparent; color: #1B2E24; font-weight: 600; font-size: 14px; flex: none">{{t.bkClose}}</button>
+</div></div>
+<div style="max-width: 760px; margin: 0 auto; padding: 28px 20px 90px; box-sizing: border-box">
+
+<sc-if value="{{bkIsForm}}" hint-placeholder-val="{{ true }}">
+<div style="background: #FFFFFF; border: 1px solid #D3E0D7; border-radius: 22px; padding: 22px; margin-bottom: 18px">
+<div style="font-weight: 700; font-size: 17px; margin-bottom: 14px">{{t.bkCustomer}}</div>
+<input class="rv-in" type="text" value="{{bkName}}" onInput="{{bkOnName}}" placeholder="{{t.bkName}}" aria-label="{{t.bkName}}" maxlength="60">
+<input class="rv-in" type="tel" value="{{bkPhone}}" onInput="{{bkOnPhone}}" placeholder="{{t.bkPhone}}" aria-label="{{t.bkPhone}}" maxlength="20" style="margin-bottom: 0">
+</div>
+
+<div style="background: #FFFFFF; border: 1px solid #D3E0D7; border-radius: 22px; padding: 22px; margin-bottom: 18px">
+<div style="display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 6px">
+<div style="font-weight: 700; font-size: 17px">{{t.bkCount}}</div>
+<span style="font-weight: 700; font-size: 22px">{{bkCount}}</span>
+</div>
+<div style="font-size: 13px; color: #4C6558; margin-bottom: 14px">{{t.bkOneTherapist}}</div>
+<sc-for list="{{bkPersons}}" as="p" hint-placeholder-count="2">
+<div style="border: 1px solid #D3E0D7; border-radius: 16px; padding: 16px; margin-bottom: 12px; background: #F3F7F2">
+<div style="display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 10px"><div style="font-weight: 700">{{p.title}}</div><sc-if value="{{p.canRemove}}" hint-placeholder-val="{{ false }}"><button type="button" onClick="{{p.remove}}" style="min-height: 36px; padding: 0 14px; border-radius: 999px; border: 1px solid #C3D6CB; background: transparent; color: #4C6558; font-size: 13px; font-weight: 600">{{t.bkRemove}}</button></sc-if></div>
+<div style="display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 12px">
+<div style="min-width: 0"><div style="font-weight: 600">{{p.label}}</div><div style="color: #356858; font-weight: 700">{{p.price}}</div></div>
+<button type="button" onClick="{{p.change}}" style="min-height: 40px; padding: 0 16px; border-radius: 999px; border: 1px solid #356858; background: #FFFFFF; color: #1F4D3F; font-weight: 600; font-size: 14px; flex: none">{{t.bkChange}}</button>
+</div>
+<div style="font-size: 13px; color: #4C6558; margin-bottom: 6px">{{t.bkTherapist}}</div>
+<div style="display: flex; gap: 10px">
+<button type="button" class="bk-seg" onClick="{{p.pickM}}" style="background: {{p.mBg}}; color: {{p.mColor}}">{{t.bkMale}}</button>
+<button type="button" class="bk-seg" onClick="{{p.pickF}}" style="background: {{p.fBg}}; color: {{p.fColor}}">{{t.bkFemale}}</button>
+</div>
+</div>
+</sc-for>
+<sc-if value="{{bkCanAdd}}" hint-placeholder-val="{{ true }}">
+<button type="button" onClick="{{bkAdd}}" style="width: 100%; min-height: 50px; border-radius: 14px; border: 1.5px dashed #356858; background: transparent; color: #1F4D3F; font-weight: 700; font-size: 16px">+ {{t.bkAddMore}}</button>
+</sc-if>
+</div>
+
+<div style="background: #FFFFFF; border: 1px solid #D3E0D7; border-radius: 22px; padding: 22px; margin-bottom: 18px">
+<div style="font-weight: 700; font-size: 17px; margin-bottom: 14px">{{t.bkLoc}}</div>
+<div style="display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 14px">
+<button type="button" class="bk-seg" onClick="{{bkPickApt}}" style="min-width: 96px; background: {{locAptBg}}; color: {{locAptColor}}">{{t.bkApt}}</button>
+<button type="button" class="bk-seg" onClick="{{bkPickHotel}}" style="min-width: 96px; background: {{locHotelBg}}; color: {{locHotelColor}}">{{t.bkHotel}}</button>
+<button type="button" class="bk-seg" onClick="{{bkPickHome}}" style="min-width: 96px; background: {{locHomeBg}}; color: {{locHomeColor}}">{{t.bkHome}}</button>
+</div>
+<sc-if value="{{bkHasLoc}}" hint-placeholder-val="{{ false }}">
+<textarea class="rv-in" rows="3" value="{{bkAddr}}" onInput="{{bkOnAddr}}" placeholder="{{bkAddrPh}}" aria-label="{{t.bkAddr}}" maxlength="300" style="resize: vertical"></textarea>
+<input class="rv-in" type="text" value="{{bkLandmark}}" onInput="{{bkOnLandmark}}" placeholder="{{t.bkLandmark}}" aria-label="{{t.bkLandmark}}" maxlength="120" style="margin-bottom: 0">
+</sc-if>
+</div>
+
+<div style="background: #FFFFFF; border: 1px solid #D3E0D7; border-radius: 22px; padding: 22px; margin-bottom: 18px">
+<div style="font-weight: 700; font-size: 17px; margin-bottom: 14px">{{t.bkSched}}</div>
+<div style="display: flex; gap: 12px; flex-wrap: wrap">
+<input class="rv-in" type="date" value="{{bkDate}}" onInput="{{bkOnDate}}" aria-label="{{t.bkDate}}" style="flex: 1 1 160px; width: auto; margin-bottom: 0">
+<input class="rv-in" type="time" value="{{bkTime}}" onInput="{{bkOnTime}}" aria-label="{{t.bkTime}}" style="flex: 1 1 120px; width: auto; margin-bottom: 0">
+</div>
+</div>
+
+<div style="background: #1F4D3F; color: #FFFFFF; border-radius: 22px; padding: 22px; display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap">
+<div><div style="font-size: 14px; color: #DCE9E1">{{t.bkTotalLabel}}</div><div style="font-weight: 700; font-size: 28px">{{bkTotal}}</div></div>
+<button type="button" onClick="{{bkGoSummary}}" style="min-height: 50px; padding: 0 28px; border-radius: 999px; border: none; background: #DCE9E1; color: #1B2E24; font-weight: 700; font-size: 16px">{{t.bkNext}}</button>
+</div>
+<sc-if value="{{bkError}}" hint-placeholder-val="{{ false }}"><div style="margin-top: 12px; font-size: 14px; font-weight: 600; color: #9B2C1F">{{bkError}}</div></sc-if>
+</sc-if>
+
+<sc-if value="{{bkIsSummary}}" hint-placeholder-val="{{ false }}">
+<div style="background: #FFFFFF; border: 1px solid #D3E0D7; border-radius: 22px; padding: 22px; margin-bottom: 18px">
+<div style="font-weight: 700; font-size: 17px; margin-bottom: 14px">{{t.bkOrderList}}</div>
+<sc-for list="{{bkSumPersons}}" as="sp" hint-placeholder-count="2">
+<div style="display: flex; justify-content: space-between; gap: 14px; padding: 12px 0; border-bottom: 1px solid #DCE9E1"><div style="min-width: 0"><div style="font-weight: 700">{{sp.title}}</div><div style="color: #4C6558; font-size: 15px">{{sp.line}}</div></div><div style="font-weight: 700; white-space: nowrap">{{sp.price}}</div></div>
+</sc-for>
+<div style="display: flex; justify-content: space-between; padding-top: 16px; font-weight: 700; font-size: 20px"><span>{{t.bkTotalLabel}}</span><span>{{bkTotal}}</span></div>
+</div>
+<div style="background: #FFFFFF; border: 1px solid #D3E0D7; border-radius: 22px; padding: 22px; margin-bottom: 18px; font-size: 15px">
+<div style="font-weight: 700; font-size: 17px; margin-bottom: 12px">{{t.bkDetail}}</div>
+<div style="display: grid; grid-template-columns: minmax(96px, 120px) minmax(0, 1fr); gap: 8px 14px">
+<span style="color: #4C6558">{{t.bkCityLabel}}</span><span>{{bkSumCity}}</span>
+<span style="color: #4C6558">{{t.bkNameShort}}</span><span>{{bkSumName}}</span>
+<span style="color: #4C6558">WhatsApp</span><span>{{bkSumPhone}}</span>
+<span style="color: #4C6558">{{t.bkLoc}}</span><span>{{bkSumLoc}}</span>
+<span style="color: #4C6558">{{t.bkAddr}}</span><span>{{bkSumAddr}}</span>
+<span style="color: #4C6558">{{t.bkLandmark}}</span><span>{{bkSumLandmark}}</span>
+<span style="color: #4C6558">{{t.bkSched}}</span><span>{{bkSumSched}}</span>
+</div></div>
+<div style="display: flex; gap: 12px; flex-wrap: wrap">
+<button type="button" onClick="{{bkBack}}" style="min-height: 52px; padding: 0 26px; border-radius: 999px; border: 1px solid #1B2E24; background: transparent; color: #1B2E24; font-weight: 600; font-size: 16px">{{t.bkEdit}}</button>
+<button type="button" onClick="{{bkConfirm}}" style="min-height: 52px; padding: 0 30px; border-radius: 999px; border: none; background: #1F4D3F; color: #FFFFFF; font-weight: 700; font-size: 17px; flex: 1 1 200px">{{t.orderNow}}</button>
+</div>
+</sc-if>
+
+<sc-if value="{{bkIsDone}}" hint-placeholder-val="{{ false }}">
+<div style="background: #FFFFFF; border: 1px solid #D3E0D7; border-radius: 22px; padding: 32px 24px; text-align: center">
+<div aria-hidden="true" style="width: 64px; height: 64px; border-radius: 50%; background: #356858; margin: 0 auto 16px; display: flex; align-items: center; justify-content: center"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.500"></path></svg></div>
+<div style="font-family: 'Shippori Mincho', serif; font-weight: 700; font-size: 26px; margin-bottom: 8px">{{t.bkDoneTitle}}</div>
+<div style="font-size: 15px; color: #4C6558; margin-bottom: 6px">{{t.bkCode}}</div>
+<div style="font-weight: 700; font-size: 24px; letter-spacing: 0.08em; margin-bottom: 18px">{{bkCode}}</div>
+<p style="margin: 0 auto 22px; max-width: 460px; color: #4C6558">{{t.bkDoneText}}</p>
+<div style="display: flex; gap: 12px; justify-content: center; flex-wrap: wrap">
+<a href="{{bkWaHref}}" style="min-height: 50px; padding: 0 26px; border-radius: 999px; background: #1F4D3F; color: #FFFFFF; font-weight: 600; font-size: 16px; text-decoration: none; display: inline-flex; align-items: center">{{t.bkSendWa}}</a>
+<button type="button" onClick="{{bkClose}}" style="min-height: 50px; padding: 0 26px; border-radius: 999px; border: 1px solid #1B2E24; background: transparent; color: #1B2E24; font-weight: 600; font-size: 16px">{{t.bkClose}}</button>
+</div></div>
+</sc-if>
+
+</div>
+
+<sc-if value="{{bkPickerOpen}}" hint-placeholder-val="{{ false }}">
+<div onClick="{{bkClosePicker}}" style="position: fixed; left: 0; top: 0; right: 0; bottom: 0; z-index: 5; background: rgba(10,26,20,0.6); display: flex; align-items: flex-end; justify-content: center">
+<div onClick="{{stop}}" class="lb-pop" style="width: 100%; max-width: 560px; max-height: 82vh; overflow-y: auto; background: #FFFFFF; border-radius: 24px 24px 0 0; padding: 20px 18px 28px; box-sizing: border-box">
+<div style="font-weight: 700; font-size: 18px; margin-bottom: 12px">{{t.bkPickTitle}}</div>
+<sc-for list="{{bkPickItems}}" as="it" hint-placeholder-count="6">
+<button type="button" onClick="{{it.pick}}" style="width: 100%; display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 14px 12px; margin-bottom: 6px; border-radius: 14px; border: 1px solid {{it.bd}}; background: {{it.bg}}; font-size: 15.500px; color: #1B2E24; text-align: left"><span>{{it.label}}</span><span style="font-weight: 700; white-space: nowrap">{{it.price}}</span></button>
+</sc-for>
+</div></div>
+</sc-if>
+</div>
+</sc-if>
+
+<!-- INFO LAYANAN & LOWONGAN -->
+<sc-if value="{{info.open}}" hint-placeholder-val="{{ false }}">
+<div onClick="{{closeInfo}}" style="position: fixed; left: 0; top: 0; right: 0; bottom: 0; z-index: 110; background: rgba(10,26,20,0.86); display: flex; align-items: center; justify-content: center; padding: 20px; box-sizing: border-box; cursor: default">
+<div class="lb-pop" onClick="{{stop}}" style="position: relative; width: 100%; max-width: {{info.maxW}}; max-height: calc(100vh - 40px); overflow-y: auto; background: #1F4D3F; color: #F3F7F2; border-radius: 26px; padding: 44px 32px 32px; box-sizing: border-box; box-shadow: 0 30px 80px rgba(0,0,0,0.55)">
+<div style="font-family: 'Shippori Mincho', serif; font-weight: 700; font-size: 28px; line-height: 1.25; margin-bottom: 14px">{{info.title}}</div>
+<sc-if value="{{info.notJob}}" hint-placeholder-val="{{ true }}"><p style="margin: 0 0 28px; font-size: 17px; color: #DCE9E1">{{info.text}}</p></sc-if>
+<sc-if value="{{info.isJob}}" hint-placeholder-val="{{ false }}">
+<div style="font-weight: 700; font-size: 17px; margin: 0 0 8px; color: #FFFFFF">{{t.jobQualTitle}}</div>
+<div style="white-space: pre-line; font-size: 16px; line-height: 1.6; color: #DCE9E1; margin-bottom: 20px">{{t.jobQual}}</div>
+<div style="font-weight: 700; font-size: 17px; margin: 0 0 8px; color: #FFFFFF">{{t.jobReqTitle}}</div>
+<div style="white-space: pre-line; font-size: 16px; line-height: 1.6; color: #DCE9E1; margin-bottom: 22px">{{t.jobReq}}</div>
+<div style="font-size: 15px; color: #DCE9E1; margin-bottom: 14px">{{t.jobSend}} <span style="color: #FFFFFF; font-weight: 700; word-break: break-all">halo.yurumymassage@gmail.com</span></div>
+<a href="{{info.mailHref}}" style="width: 100%; min-height: 50px; box-sizing: border-box; border-radius: 999px; background: {{accent}}; color: #1B2E24; font-weight: 600; font-size: 16px; text-decoration: none; display: flex; align-items: center; justify-content: center">{{t.jobMailBtn}}</a>
+</sc-if>
+<sc-if value="{{info.isSoon}}" hint-placeholder-val="{{ false }}">
+<button type="button" disabled aria-disabled="true" style="width: 100%; min-height: 50px; box-sizing: border-box; border-radius: 999px; border: none; background: #8A9690; color: #E3E8E5; font-weight: 600; font-size: 16px; display: flex; align-items: center; justify-content: center; cursor: not-allowed; opacity: 0.8">{{info.btn}}</button>
+</sc-if>
+<sc-if value="{{info.isWa}}" hint-placeholder-val="{{ true }}">
+<a href="https://wa.me/6285799672491" style="width: 100%; min-height: 50px; box-sizing: border-box; border-radius: 999px; background: {{accent}}; color: #1B2E24; font-weight: 600; font-size: 16px; text-decoration: none; display: flex; align-items: center; justify-content: center">{{info.btn}}</a>
+</sc-if>
+<button type="button" onClick="{{closeInfo}}" aria-label="{{info.closeLabel}}" style="position: absolute; right: 12px; top: 12px; width: 44px; height: 44px; border-radius: 50%; border: none; background: rgba(255,255,255,0.1); display: flex; align-items: center; justify-content: center; padding: 0">
+<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"></path></svg>
+</button>
+</div>
+</div>
+</sc-if>
+
+<!-- DETAIL TREATMENT -->
+<sc-if value="{{lb.open}}" hint-placeholder-val="{{ false }}">
+<div onClick="{{closeLb}}" style="position: fixed; left: 0; top: 0; right: 0; bottom: 0; z-index: 100; background: rgba(10,26,20,0.86); display: flex; align-items: center; justify-content: center; padding: 20px; box-sizing: border-box; cursor: zoom-out">
+<div class="lb-pop" onClick="{{stop}}" style="position: relative; width: 100%; max-width: 860px; max-height: calc(100vh - 40px); overflow-y: auto; background: #1F4D3F; border-radius: 26px; box-shadow: 0 30px 80px rgba(0,0,0,0.55); cursor: default">
+<sc-if value="{{lb.hasPhoto}}" hint-placeholder-val="{{ false }}">
+<img src="{{lb.photo}}" alt="{{lb.title}}" style="width: 100%; max-height: 62vh; object-fit: cover; display: block">
+</sc-if>
+<sc-if value="{{lb.noPhoto}}" hint-placeholder-val="{{ true }}">
+<div style="width: 100%; height: 260px; background: linear-gradient(160deg, #356858 0%, #1F4D3F 100%); display: flex; align-items: center; justify-content: center; color: #C3D6CB; font-size: 15px">{{lb.soon}}</div>
+</sc-if>
+<sc-if value="{{lb.hasText}}" hint-placeholder-val="{{ true }}">
+<div style="padding: 28px 32px 34px; color: #F3F7F2">
+<div style="font-family: 'Shippori Mincho', serif; font-weight: 700; font-size: 32px; line-height: 1.2; margin-bottom: 12px">{{lb.title}}</div>
+<p style="margin: 0; font-size: 17px; color: #DCE9E1">{{lb.text}}</p>
+</div>
+</sc-if>
+<button type="button" onClick="{{closeLb}}" aria-label="{{lb.closeLabel}}" style="position: absolute; right: 14px; top: 14px; width: 44px; height: 44px; border-radius: 50%; border: none; background: rgba(31,77,63,0.82); display: flex; align-items: center; justify-content: center; padding: 0">
+<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"></path></svg>
+</button>
+</div>
+</div>
+</sc-if>
+
+</div>
+</template>
+<script>
+/* Mini runtime: merender template Yurumy (sc-if / sc-for / {{lookup}}) tanpa framework */
+(function () {
+  var state = {}, inst = null, root = document.getElementById('app');
+  var tpl = document.getElementById('tpl');
+  function lookup(scope, path) {
+    var parts = path.trim().split('.'), v = scope;
+    for (var i = 0; i < parts.length; i++) { if (v == null) return undefined; v = v[parts[i]]; }
+    return v;
+  }
+  var HOLE = /\{\{([^}]*)\}\}/g;
+  function interp(str, scope) {
+    return str.replace(HOLE, function (_, p) { var v = lookup(scope, p); return v == null || v === false ? '' : String(v); });
+  }
+  function single(str) { var m = /^\s*\{\{([^}]*)\}\}\s*$/.exec(str); return m ? m[1] : null; }
+  function build(node, scope, out) {
+    if (node.nodeType === 3) { var tx = interp(node.nodeValue, scope); if (tx !== '' ) out.appendChild(document.createTextNode(tx)); return; }
+    if (node.nodeType !== 1) return;
+    var tag = node.nodeName.toLowerCase();
+    if (tag === 'sc-if') { var c = single(node.getAttribute('value') || ''); if (c && lookup(scope, c)) kids(node, scope, out); return; }
+    if (tag === 'sc-for') {
+      var lp = single(node.getAttribute('list') || ''), as = node.getAttribute('as') || 'item';
+      var list = lp ? lookup(scope, lp) : null;
+      if (list) for (var i = 0; i < list.length; i++) { var s2 = Object.create(scope); s2[as] = list[i]; s2.index = i; kids(node, s2, out); }
+      return;
+    }
+    var el = node.namespaceURI && node.namespaceURI !== 'http://www.w3.org/1999/xhtml' ? document.createElementNS(node.namespaceURI, node.localName) : document.createElement(node.localName);
+    for (var a = 0; a < node.attributes.length; a++) {
+      var at = node.attributes[a], n = at.name, val = at.value;
+      if (n.indexOf('hint-') === 0) continue;
+      if (/^on[a-z]+$/.test(n)) { var h = single(val); var fn = h ? lookup(scope, h) : null; if (typeof fn === 'function') { (el.__h = el.__h || {})[n.slice(2)] = fn; } continue; }
+      var sh = single(val);
+      if (sh !== null) { var rv = lookup(scope, sh); if (rv === false || rv == null) continue; val = String(rv); } else val = interp(val, scope);
+      el.setAttribute(n, val);
+    }
+    kids(node, scope, el);
+    out.appendChild(el);
+  }
+  function kids(node, scope, out) { for (var c = node.firstChild; c; c = c.nextSibling) build(c, scope, out); }
+  function listen(el, ev) {
+    el.__l = el.__l || {};
+    if (el.__l[ev]) return; el.__l[ev] = 1;
+    el.addEventListener(ev, function (e) { var f = el.__h && el.__h[ev]; if (f) f(e); });
+  }
+  function patch(live, fresh) {
+    if (live.nodeType === 3) { if (live.nodeValue !== fresh.nodeValue) live.nodeValue = fresh.nodeValue; return; }
+    var i, n;
+    for (i = live.attributes.length - 1; i >= 0; i--) { n = live.attributes[i].name; if (!fresh.hasAttribute(n)) live.removeAttribute(n); }
+    for (i = 0; i < fresh.attributes.length; i++) { n = fresh.attributes[i].name; var v = fresh.attributes[i].value; if (live.getAttribute(n) !== v) live.setAttribute(n, v); }
+    live.__h = fresh.__h;
+    if (fresh.__h) for (var ev in fresh.__h) listen(live, ev);
+    var tn = live.nodeName;
+    if ((tn === 'INPUT' || tn === 'TEXTAREA') && fresh.hasAttribute('value')) { var nv = fresh.getAttribute('value'); if (live.value !== nv) live.value = nv; }
+    var lc = live.childNodes, fc = fresh.childNodes, k;
+    for (k = 0; k < fc.length; k++) {
+      if (k >= lc.length) { adopt(fc[k].cloneNode(true), fc[k]); live.appendChild(adopted); continue; }
+      if (lc[k].nodeType === fc[k].nodeType && lc[k].nodeName === fc[k].nodeName) patch(lc[k], fc[k]);
+      else { adopt(fc[k].cloneNode(true), fc[k]); live.replaceChild(adopted, lc[k]); }
+    }
+    while (live.childNodes.length > fc.length) live.removeChild(live.lastChild);
+  }
+  var adopted;
+  function adopt(clone, src) { copyH(clone, src); adopted = clone; }
+  function copyH(c, s) {
+    if (s.nodeType !== 1) return;
+    c.__h = s.__h; if (s.__h) for (var ev in s.__h) listen(c, ev);
+    if ((c.nodeName === 'INPUT' || c.nodeName === 'TEXTAREA') && s.hasAttribute('value')) c.value = s.getAttribute('value');
+    for (var i = 0; i < s.childNodes.length; i++) copyH(c.childNodes[i], s.childNodes[i]);
+  }
+  function render() {
+    var vals = inst.renderVals();
+    var frag = document.createElement('div');
+    kids(tpl.content, vals, frag);
+    patch(root, frag);
+  }
+  window.DCLogic = function (props) { this.props = props || {}; };
+  window.DCLogic.prototype.setState = function (p) { Object.assign(this.state, p); render(); };
+  window.DCLogic.prototype.forceUpdate = function () { render(); };
+  window.__mount = function (C) { inst = new C({}); render(); if (inst.componentDidMount) inst.componentDidMount(); };
+})();
+
+</script>
+<script>
+
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.state = { scrolled: false, lang: 'id', menuOpen: false, langOpen: false, lbIndex: -1, aboutOpen: false, faqIndex: 0, subLayanan: false, subJobs: false, info: '', city: '', rvName: '', rvText: '', rvStars: 0, rvMsg: '', extraReviews: [], sel: {}, bk: null };
+  }
+  componentDidMount() {
+    try {
+      const saved = JSON.parse(window.localStorage.getItem('yurumy_reviews') || '[]');
+      if (Array.isArray(saved) && saved.length) this.setState({ extraReviews: saved.slice(0, 20) });
+    } catch (e) {}
+    this._timer = setInterval(() => this.forceUpdate(), 1000);
+    try {
+      const keys = ['Ambarawa','Banjarnegara','Banyumas','Jepara','Kab. Semarang','Kota Semarang','Magelang','Pati','Purwokerto Selatan','Purwokerto Timur','Purwokerto Utara','Salatiga','Surakarta','Temanggung','Wonosobo','Bandung','Bekasi','Bogor','Cianjur','Cirebon','Garut','Indramayu','Tasikmalaya'];
+      const norm = (x) => x.toLowerCase().replace(/^(kota|kab\.?)\s*/, '').trim();
+      const qp = new URLSearchParams(window.location.search);
+      const raw = (qp.get('kota') || qp.get('city') || qp.get('area') || qp.get('loc') || '').replace(/[+_-]/g, ' ');
+      let first = keys.find((k) => raw && norm(k) === norm(raw)) || 'Kota Semarang';
+      this._autoCity = first;
+      this.setState({ city: first });
+      if (navigator.geolocation) {
+        navigator.geolocation.getCurrentPosition((pos) => {
+          const la = pos.coords.latitude, lo = pos.coords.longitude;
+          const pts = [['Ambarawa','Ambarawa',-7.26,110.40],['Banjarnegara','Banjarnegara',-7.40,109.69],['Banyumas','Banyumas',-7.51,109.29],['Jepara','Jepara',-6.59,110.67],['Kab. Semarang','Semarang',-7.14,110.41],['Kota Semarang','Semarang',-6.99,110.42],['Magelang','Magelang',-7.47,110.22],['Pati','Pati',-6.75,111.04],['Purwokerto Timur','Purwokerto',-7.43,109.24],['Salatiga','Salatiga',-7.33,110.50],['Surakarta','Surakarta',-7.56,110.83],['Temanggung','Temanggung',-7.32,110.17],['Wonosobo','Wonosobo',-7.36,109.90],['Bandung','Bandung',-6.91,107.61],['Bekasi','Bekasi',-6.24,106.99],['Bogor','Bogor',-6.60,106.80],['Cianjur','Cianjur',-6.82,107.14],['Cirebon','Cirebon',-6.71,108.56],['Garut','Garut',-7.21,107.91],['Indramayu','Indramayu',-6.33,108.32],['Tasikmalaya','Tasikmalaya',-7.33,108.22]];
+          let best = null, bd = 1e9;
+          pts.forEach((q) => { const dx = (lo - q[3]) * 111.32 * Math.cos(la * Math.PI / 180), dy = (la - q[2]) * 110.57, d = Math.sqrt(dx * dx + dy * dy); if (d < bd) { bd = d; best = q; } });
+          if (best && bd <= 45) {
+            const patch = { gpsCity: best[1] };
+            if (this.state.city && this.state.city === this._autoCity) patch.city = best[0];
+            this.setState(patch);
+          }
+        }, () => {}, { timeout: 8000, maximumAge: 600000 });
+      }
+    } catch (e) {}
+    this._onScroll = (e) => {
+      const t = e && e.target;
+      let y = 0;
+      if (t && t !== document && t.scrollTop !== undefined) {
+        if (t.scrollHeight <= t.clientHeight) return;
+        y = t.scrollTop;
+      } else {
+        y = window.pageYOffset || (document.scrollingElement && document.scrollingElement.scrollTop) || 0;
+      }
+      const s = y > 24;
+      if (s !== this.state.scrolled) this.setState({ scrolled: s });
+    };
+    window.addEventListener('scroll', this._onScroll, true);
+  }
+  componentWillUnmount() {
+    clearInterval(this._timer);
+    window.removeEventListener('scroll', this._onScroll, true);
+  }
+  renderVals() {
+    const phases = {
+      pagi: { filter: 'brightness(1.05) saturate(1.05)', scrim: 'rgba(31,77,63,0.45)', accent: '#DCE9E1', stars: false },
+      siang: { filter: 'none', scrim: 'rgba(31,77,63,0.6)', accent: '#DCE9E1', stars: false },
+      sore: { filter: 'sepia(0.4) saturate(1.35) hue-rotate(-12deg) brightness(0.95)', scrim: 'rgba(27,46,36,0.5)', accent: '#DCE9E1', stars: false },
+      malam: { filter: 'brightness(0.42) saturate(0.7) hue-rotate(15deg)', scrim: 'rgba(8,20,16,0.2)', accent: '#DCE9E1', stars: true }
+    };
+    // Waktu Jakarta (WIB, UTC+7), sama untuk semua pengunjung
+    const jk = new Date(Date.now() + 7 * 3600 * 1000);
+    const h = jk.getUTCHours();
+    const clock = String(h).padStart(2, '0') + ':' + String(jk.getUTCMinutes()).padStart(2, '0') + ':' + String(jk.getUTCSeconds()).padStart(2, '0');
+    let auto = 'malam';
+    if (h >= 5 && h < 11) auto = 'pagi';
+    else if (h >= 11 && h < 15) auto = 'siang';
+    else if (h >= 15 && h < 18) auto = 'sore';
+    const phase = phases[auto];
+
+    const langs = {
+      id: {
+        code: 'ID', langLabel: 'Pilih bahasa', menuLabel: 'Menu',
+        navAbout: 'Tentang', navServices: 'Perawatan', navPrice: 'Harga', navLocation: 'Lokasi', navContact: 'Hubungi Kami', navFaq: 'FAQ',
+        navLayanan: 'Layanan', navJobs: 'Lowongan', optOnsite: 'Datang ke Lokasi', optHome: 'Home Care', optTherapist: 'Mitra Terapis', optFranchise: 'Mitra Franchise & Partnership',
+        onsiteText: 'Mohon maaf, untuk saat ini kami belum mempunyai outlet. Silakan pilih opsi layanan Home Care.', onsiteBtn: 'Pilih Home Care',
+        homeText: 'Silakan reservasikan diri Anda melalui WhatsApp.', homeBtn: 'Reservasi via WhatsApp',
+        therapistText: 'Tertarik bergabung sebagai Mitra Terapis Yurumy? Hubungi kami melalui WhatsApp.', franchiseText: 'COMING SOON', mgmtBtn: 'Hubungi Management', contactBtn: 'Hubungi via WhatsApp',
+        greet: { pagi: 'Selamat pagi', siang: 'Selamat siang', sore: 'Selamat sore', malam: 'Selamat malam' },
+        faqEyebrow: 'FAQ', faqTitle: 'Pertanyaan yang sering diajukan.', faqItems: [{"q": "Apa saja layanan yang tersedia di Yurumy?", "a": "Yurumy menyediakan layanan massage dan reflexology untuk membantu tubuh terasa lebih rileks, nyaman, dan segar kembali."}, {"q": "Apakah bisa memilih terapis?", "a": "Untuk pilihan terapis, silakan informasikan saat melakukan reservasi. Ketersediaan terapis dapat berbeda tergantung jadwal."}, {"q": "Apakah harus melakukan reservasi terlebih dahulu?", "a": "Tidak wajib, tetapi reservasi sangat disarankan agar kami dapat menyiapkan waktu dan terapis sesuai kebutuhan Anda."}, {"q": "Apakah treatment full body massage bisa untuk pria dan wanita?", "a": "Ya. Yurumy melayani pria maupun wanita dengan pelayanan sesuai gender."}, {"q": "Apakah menerima pelayanan untuk anak-anak?", "a": "Ya, Yurumy menerima pelayanan untuk anak-anak."}, {"q": "Apakah tersedia layanan untuk pasangan?", "a": "Ya, kami menyediakan layanan untuk pasangan."}, {"q": "Bagaimana cara melakukan reservasi?", "a": "Reservasi dapat dilakukan melalui WhatsApp. Silakan hubungi kami dan informasikan layanan serta waktu yang Anda inginkan."}, {"q": "Bagaimana sistem pembayarannya?", "a": "Pembayaran dapat dilakukan melalui cash, bank transfer, atau QRIS setelah selesai treatment."}, {"q": "Berapa lama durasi massage?", "a": "Kami menyediakan beberapa pilihan durasi. Silakan hubungi kami untuk mengetahui pilihan durasi dan harga yang tersedia."}, {"q": "Apakah Yurumy menyediakan layanan plus-plus?", "a": "Tidak. Yurumy hanya menyediakan pelayanan sesuai gender."}],
+        heroEyebrow: 'Pijat & refleksi untuk keluarga',
+        heroTitle: 'Rehat sejenak untuk tubuh, tenang untuk seluruh keluarga.',
+        heroText: 'Pijat dan refleksi dalam suasana hangat dan tenang di Yurumy. Cocok untuk ayah, ibu, hingga kakek dan nenek, datang sendiri maupun bersama keluarga.',
+        c1: 'Terapis Ramah & Profesional', c3: 'Gratis Biaya Transportasi', c4: 'Pemesanan Mudah', c5: 'Tarif mulai Rp 80.000 Ribuan', cs0: 'Melayani area Anda', cs1: 'Melayani ',
+        v1t: 'Harga mulai dari 80 ribuan', v1d: 'Tarif ramah di kantong untuk seluruh anggota keluarga.', v4d: 'Terapis kami siap datang ke lokasi Anda.', v4t0: 'Melayani wilayah Anda', v4t1: 'Siap datang ke ',
+        v2t: 'Suasana tenang', v2d: 'Ruangan nyaman agar badan dan pikiran benar-benar beristirahat.',
+        v3t: 'Reservasi mudah', v3d: 'Pesan jadwal lewat WhatsApp, tanpa perlu antre lama.',
+        aboutEyebrow: 'Tentang kami', aboutTitle: 'TENTANG KAMI',
+        aboutP1: 'Yurumy Family Massage & Reflexology adalah tempat dan layanan pijat untuk kesehatan keluarga yang didirikan pada tahun 2024.',
+        aboutP2: 'Semua terapis di Yurumy Reflexology adalah terapis yang andal dan profesional, dan terus menjunjung tinggi “pelayanan terbaik kami pada pelanggan”.',
+        aboutP3: 'Kombinasi teknik refleksi Cina dan Jepang dengan teknik tradisional Indonesia yang digunakan di Yurumy telah terbukti bermanfaat bagi kebugaran fisik kita.',
+        svcEyebrow: 'Perawatan', svcTitle: 'Perawatan',
+        s1t: 'Refleksi Kaki', s1d: 'Pijat titik-titik refleksi pada telapak dan betis untuk melancarkan peredaran dan meredakan pegal setelah beraktivitas.',
+        s2t: 'Full Body Massage', s2d: 'Pijatan menyeluruh dari kepala hingga kaki untuk mengendurkan otot yang tegang dan membuat badan terasa segar kembali.',
+        s3t: 'Thai Massage', s3d: 'Perpaduan tekanan dan peregangan gerak ala Thailand untuk melenturkan otot dan sendi, melancarkan peredaran, dan mengembalikan kelenturan badan.',
+        s4t: 'Mix Treatment', s4d: 'Paket hemat yang memadukan Refleksi Kaki dan Full Body Massage dalam satu kunjungan. Dua perawatan favorit dengan harga lebih hemat dibanding dipesan satuan.',
+        svcNote: 'Daftar perawatan di atas contoh awal. Sesuaikan dengan layanan Yurumy yang sebenarnya.',
+        priceEyebrow: 'Harga', priceTitle: 'Transparan dan mudah dipilih.', priceNote: 'Isi durasi dan harga sesuai daftar layanan Yurumy.',
+        dur: '[durasi] menit', famMeta: 'Refleksi Kaki + Full Body Massage, [durasi] menit', soon: 'Foto segera hadir', zoom: 'Lihat detail', close: 'Tutup', priceTag: 'Rp [harga]',
+        c1t: 'Reflexology', c1d: 'Pemijatan titik refleksi pada telapak kaki dan betis untuk relaksasi kaki yang lelah.',
+        c2t: 'Thai Massage', c2d: 'Kombinasi tekanan dan peregangan pasif yang dipandu terapis untuk melenturkan badan.',
+        c3t: 'Full Body Massage', c3d: 'Pijat menyeluruh dari bahu hingga kaki untuk relaksasi setelah seharian beraktivitas.',
+        c4t: 'Totok Wajah', c4d: 'Pijat titik pada wajah, pelipis, dan kepala dengan tekanan lembut.',
+        c5t: 'Ear Candle', c5d: 'Sesi relaksasi telinga dengan lilin telinga yang dikerjakan terapis terlatih.',
+        c6t: 'Back & Shoulder', c6d: 'Pijat fokus pada punggung dan bahu yang terasa tegang.',
+        c7t: 'Mix Treatment', c7d: 'Paket kombinasi dua treatment dalam satu kunjungan: Body Massage dipadukan dengan Ear Candle atau Reflexology.',
+        areaTitle: 'Kota yang dilayani terapis Yurumy', areaSub: 'Pilih kota Anda untuk melihat layanan Home Care dan daftar harganya.', areaNote: 'Kota Anda belum terdaftar? Chat admin kami lewat', navArea: 'Area Layanan',
+        cityBack: 'Kembali', cityPre: 'Pijat Panggilan ', citySuf: '', cityIntro: 'Terapis Yurumy datang ke rumah Anda. Pilih perawatan, lalu pesan lewat WhatsApp.', orderNow: 'Pesan Sekarang', waMsg: 'Halo Yurumy, saya ingin memesan {name} di {city}.',
+        priceTitle: 'Daftar Harga', priceCol1: 'Perawatan', priceCol2: 'Harga', minUnit: 'menit', priceNote: 'Konfirmasi harga dan jadwal melalui WhatsApp.',
+        bkPickDur: 'Pilih durasi:', bkTitle: 'Data Pemesanan', bkSummary: 'Ringkasan Pesanan', bkCityLabel: 'Kota', bkCustomer: 'Data Pemesan', bkName: 'Nama lengkap', bkNameShort: 'Nama', bkPhone: 'No. HP / WhatsApp', bkCount: 'Jumlah orang', bkAddMore: 'Tambah treatment lain (untuk orang lain)', bkRemove: 'Hapus', bkOneTherapist: '1 orang dilayani 1 terapis. Setiap orang boleh memilih treatment yang berbeda, lalu pilih jenis kelamin terapisnya.', bkPerson: 'Orang', bkChange: 'Ubah', bkTherapist: 'Terapis', bkMale: 'Laki-laki', bkFemale: 'Perempuan', bkLoc: 'Lokasi treatment', bkApt: 'Apartemen', bkHotel: 'Hotel', bkHome: 'Rumah', bkAddr: 'Alamat lengkap', bkAddrApt: 'Alamat lengkap (nama apartemen, tower, lantai, no. unit)', bkAddrHotel: 'Alamat lengkap (nama hotel, no. kamar)', bkAddrHome: 'Alamat lengkap rumah', bkLandmark: 'Patokan lokasi', bkSched: 'Jadwal yang diinginkan', bkDate: 'Tanggal', bkTime: 'Jam', bkTotalLabel: 'Total treatment', bkNext: 'Lihat Ringkasan', bkOrderList: 'Pesanan', bkDetail: 'Detail pemesanan', bkEdit: 'Ubah Data', bkClose: 'Tutup', bkDoneTitle: 'Pesanan Terkirim', bkCode: 'Kode pesanan', bkDoneText: 'Rincian pesanan Anda sudah disiapkan di WhatsApp untuk admin Yurumy. Jika WhatsApp belum terbuka, tekan tombol di bawah. Admin akan mengonfirmasi jadwal dan terapis.', bkSendWa: 'Kirim ke WhatsApp Admin', bkPickTitle: 'Pilih treatment dan durasi', bkErr: 'Mohon lengkapi nama, nomor WhatsApp yang valid, jenis kelamin terapis tiap orang, jenis lokasi, dan alamat lengkap.',
+        jobTitle: 'Lowongan Mitra Terapis Yurumy', jobQualTitle: 'Kualifikasi:', jobQual: '1. Maksimal usia 45 tahun\n2. Segala jenjang pendidikan\n3. Sudah berpengalaman di bidang terapis\n4. Memiliki etika yang baik\n5. Memiliki panggilan jiwa untuk menolong dan menyembuhkan orang\n6. Memiliki No. HP aktif\n7. Bisa membaca maps', jobReqTitle: 'Persyaratan:', jobReq: '1. Surat lamaran\n2. CV terbaru\n3. Fotokopi Kartu Keluarga\n4. Fotokopi KTP\n5. Memiliki sertifikat BNSP menjadi nilai tambah (opsional)\n6. SKCK (jika ada)\n7. Sebutkan kota domisili Anda', jobSend: 'Kirim lamaranmu ke email:', jobMailBtn: 'Kirim Lamaran via Email', jobMailSubject: 'Lamaran Mitra Terapis Yurumy',
+        stepsEyebrow: 'Perawatan tambahan', stepsTitle: 'Perawatan tambahan',
+        st1t: 'Totok Wajah', st1d: 'Pijat titik-titik pada wajah untuk membantu melancarkan peredaran darah dan membuat wajah terasa lebih segar dan rileks.',
+        st2t: 'Ear Candle', st2d: 'Terapi lilin telinga yang hangat dan menenangkan, memberi sensasi rileks pada area telinga dan kepala.',
+                testiTitle: 'Cerita dari keluarga Yurumy yang sudah melakukan treatmen.', reviewCta: 'Silakan Ulas Kami:', formName: 'Nama Anda', formRating: 'Beri bintang:', formText: 'Tulis ulasan Anda di sini…', formSend: 'Kirim Ulasan', formThanks: 'Terima kasih, ulasan Anda sudah tampil!', formError: 'Mohon isi nama, pilih bintang, dan tulis ulasan.', reviewBtn: 'Tulis Ulasan', reviewSample: 'Contoh ulasan', reviewSampleText: 'Terapisnya ramah dan pijatannya pas. Badan terasa jauh lebih ringan setelah sesi.', reviewWa: 'Halo Yurumy, saya ingin memberikan ulasan: ',
+        testiQuote: '[Tulis testimoni asli pelanggan di sini.]', testiName: '[Nama pelanggan], [kota]',
+        locEyebrow: 'Lokasi pusat', locTitle: 'Lokasi Pusat & Jam Layanan',
+        addrLabel: 'Alamat', addr: 'Jl. Kanguru Selatan IX, Gayamsari No. 18',
+        hoursLabel: 'Jam layanan', hours: '08:00 WIB - 00:00 WIB',
+        adminBtn: 'Reservasi Now', mapBtn: 'Lihat Peta Lokasi',
+        mapText: 'Peta Lokasi Yurumy',
+        ctaTitle: 'Siap rehat bersama keluarga?', ctaText: 'Pesan jadwal Anda sekarang, kami siap menyambut Anda di Yurumy.',
+        ctaBtn: 'Chat WhatsApp'
+      },
+      en: {
+        code: 'ENG', langLabel: 'Choose language', menuLabel: 'Menu',
+        navAbout: 'About', navServices: 'Treatments', navPrice: 'Prices', navLocation: 'Location', navContact: 'Contact Us', navFaq: 'FAQ',
+        navLayanan: 'Service Options', navJobs: 'Careers', optOnsite: 'Visit Our Location', optHome: 'Home Care', optTherapist: 'Therapist Partner', optFranchise: 'Franchise & Partnership',
+        onsiteText: 'We are sorry, we do not have an outlet at the moment. Please choose the Home Care service option.', onsiteBtn: 'Choose Home Care',
+        homeText: 'Please make your reservation via WhatsApp.', homeBtn: 'Reserve via WhatsApp',
+        therapistText: 'Interested in joining Yurumy as a Therapist Partner? Contact us via WhatsApp.', franchiseText: 'COMING SOON', mgmtBtn: 'Contact Management', contactBtn: 'Contact via WhatsApp',
+        greet: { pagi: 'Good morning', siang: 'Good afternoon', sore: 'Good evening', malam: 'Good night' },
+        faqEyebrow: 'FAQ', faqTitle: 'Frequently asked questions.', faqItems: [{"q": "What services are available at Yurumy?", "a": "Yurumy offers massage and reflexology services to help your body feel more relaxed, comfortable, and refreshed."}, {"q": "Can I choose my therapist?", "a": "To request a specific therapist, please let us know when you make your reservation. Therapist availability may vary depending on the schedule."}, {"q": "Is a reservation required?", "a": "Not required, but a reservation is highly recommended so we can prepare the time and therapist that suit your needs."}, {"q": "Is the full body massage available for both men and women?", "a": "Yes. Yurumy serves both men and women, with service matched to each guest's gender."}, {"q": "Do you accept children?", "a": "Yes, Yurumy provides services for children."}, {"q": "Are couple services available?", "a": "Yes, we offer services for couples."}, {"q": "How do I make a reservation?", "a": "Reservations can be made via WhatsApp. Please contact us and let us know the service and time you would like."}, {"q": "How can I pay?", "a": "Payment can be made by cash, bank transfer, or QRIS after the treatment is finished."}, {"q": "How long does a massage last?", "a": "We offer several duration options. Please contact us to find out the available durations and prices."}, {"q": "Does Yurumy offer \"plus-plus\" services?", "a": "No. Yurumy only provides services matched to the guest's gender."}],
+        heroEyebrow: 'Massage & reflexology for the whole family',
+        heroTitle: 'A moment of rest for your body, and calm for the whole family.',
+        heroText: 'Massage and reflexology in a warm, quiet setting at Yurumy. Suitable for parents and grandparents alike, whether you come alone or with the family.',
+        c1: 'Friendly & Professional Therapists', c3: 'Free Transportation Fee', c4: 'Easy Booking', c5: 'Rates from Rp 80,000', cs0: 'Serving your area', cs1: 'Serving ',
+        v1t: 'Prices from Rp 80,000', v1d: 'Family-friendly rates for every member.', v4d: 'Our therapists come to your location.', v4t0: 'Serving your area', v4t1: 'We come to ',
+        v2t: 'A calm atmosphere', v2d: 'A comfortable room so your body and mind can truly rest.',
+        v3t: 'Easy booking', v3d: 'Book your slot via WhatsApp, with no long waits.',
+        aboutEyebrow: 'About us', aboutTitle: 'ABOUT US',
+        aboutP1: 'Yurumy Family Massage & Reflexology is a place and massage service for family health, founded in 2024.',
+        aboutP2: 'All therapists at Yurumy Reflexology are skilled and professional, and continue to uphold “our best service to customers”.',
+        aboutP3: 'The combination of Chinese and Japanese reflexology techniques with traditional Indonesian techniques used at Yurumy has been proven to benefit our physical fitness.',
+        svcEyebrow: 'Treatments', svcTitle: 'Treatments',
+        s1t: 'Foot Reflexology', s1d: 'Massage of the reflex points on the soles and calves to improve circulation and ease aches after a busy day.',
+        s2t: 'Full Body Massage', s2d: 'A thorough massage from head to toe to loosen tight muscles and leave you feeling refreshed.',
+        s3t: 'Thai Massage', s3d: 'A blend of pressure and assisted stretching in the Thai tradition, to ease muscles and joints, improve circulation, and restore flexibility.',
+        s4t: 'Mix Treatment', s4d: 'A value package combining Foot Reflexology and Full Body Massage in one visit. Two favorite treatments at a better price than booking them separately.',
+        svcNote: `The treatments above are a starting draft. Adjust them to Yurumy's actual services.`,
+        priceEyebrow: 'Prices', priceTitle: 'Clear and easy to choose.', priceNote: `Fill in the duration and price according to Yurumy's service list.`,
+        dur: '[duration] min', famMeta: 'Foot Reflexology + Full Body Massage, [duration] min', soon: 'Photo coming soon', zoom: 'View details', close: 'Close', priceTag: 'Rp [price]',
+        c1t: 'Reflexology', c1d: 'Reflex-point massage on the soles and calves to relax tired feet.',
+        c2t: 'Thai Massage', c2d: 'A combination of pressure and passive stretching guided by the therapist to loosen the body.',
+        c3t: 'Full Body Massage', c3d: 'A full massage from shoulders to feet to unwind after a long day.',
+        c4t: 'Facial Acupressure (Totok Wajah)', c4d: 'Gentle point massage on the face, temples, and head.',
+        c5t: 'Ear Candle', c5d: 'An ear relaxation session with ear candles, performed by a trained therapist.',
+        c6t: 'Back & Shoulder', c6d: 'A massage focused on a tense back and shoulders.',
+        c7t: 'Mix Treatment', c7d: 'A combo of two treatments in one visit: Body Massage paired with Ear Candle or Reflexology.',
+        areaTitle: 'Cities served by Yurumy therapists', areaSub: 'Choose your city to see our Home Care services and prices.', areaNote: 'Your city is not listed? Chat our admin on', navArea: 'Service Areas',
+        cityBack: 'Back', cityPre: 'Home Massage in ', citySuf: '', cityIntro: 'A Yurumy therapist comes to your home. Choose a treatment, then book via WhatsApp.', orderNow: 'Book Now', waMsg: 'Hello Yurumy, I would like to book {name} in {city}.',
+        priceTitle: 'Price List', priceCol1: 'Treatment', priceCol2: 'Price', minUnit: 'min', priceNote: 'Please confirm price and schedule via WhatsApp.',
+        bkPickDur: 'Choose duration:', bkTitle: 'Booking Details', bkSummary: 'Order Summary', bkCityLabel: 'City', bkCustomer: 'Your details', bkName: 'Full name', bkNameShort: 'Name', bkPhone: 'Phone / WhatsApp number', bkCount: 'Number of guests', bkAddMore: 'Add another treatment (for another guest)', bkRemove: 'Remove', bkOneTherapist: 'One therapist per guest. Each guest can choose a different treatment, then pick the therapist gender.', bkPerson: 'Guest', bkChange: 'Change', bkTherapist: 'Therapist', bkMale: 'Male', bkFemale: 'Female', bkLoc: 'Treatment location', bkApt: 'Apartment', bkHotel: 'Hotel', bkHome: 'House', bkAddr: 'Full address', bkAddrApt: 'Full address (apartment name, tower, floor, unit no.)', bkAddrHotel: 'Full address (hotel name, room no.)', bkAddrHome: 'Full home address', bkLandmark: 'Nearby landmark', bkSched: 'Preferred schedule', bkDate: 'Date', bkTime: 'Time', bkTotalLabel: 'Treatment total', bkNext: 'View Summary', bkOrderList: 'Order', bkDetail: 'Booking details', bkEdit: 'Edit Details', bkClose: 'Close', bkDoneTitle: 'Order Sent', bkCode: 'Order code', bkDoneText: 'Your order details are ready in WhatsApp for the Yurumy admin. If WhatsApp did not open, tap the button below. The admin will confirm the schedule and therapists.', bkSendWa: 'Send to Admin on WhatsApp', bkPickTitle: 'Choose treatment and duration', bkErr: 'Please enter your name, a valid WhatsApp number, a therapist gender for each guest, the location type, and the full address.',
+        jobTitle: 'Yurumy Therapist Partner Vacancy', jobQualTitle: 'Qualifications:', jobQual: '1. Maximum age 45 years\n2. Any level of education\n3. Experienced as a therapist\n4. Good manners and etiquette\n5. A calling to help and heal others\n6. An active phone number\n7. Able to read maps', jobReqTitle: 'Requirements:', jobReq: '1. Application letter\n2. Latest CV\n3. Copy of Family Card (Kartu Keluarga)\n4. Copy of ID card (KTP)\n5. A BNSP certificate is a plus (optional)\n6. Police clearance letter (SKCK), if available\n7. State the city where you live', jobSend: 'Send your application to:', jobMailBtn: 'Send Application by Email', jobMailSubject: 'Yurumy Therapist Partner Application',
+        stepsEyebrow: 'Additional treatments', stepsTitle: 'Additional treatments',
+        st1t: 'Facial Acupressure (Totok Wajah)', st1d: 'Gentle pressure on facial points to help circulation and leave your face feeling fresh and relaxed.',
+        st2t: 'Ear Candle', st2d: 'A warm, soothing ear candle therapy that brings a calm, relaxed feeling to the ears and head.',
+        testiTitle: 'Stories from Yurumy families who have enjoyed our treatments.', reviewCta: 'Please review us:', formName: 'Your name', formRating: 'Your rating:', formText: 'Write your review here…', formSend: 'Submit Review', formThanks: 'Thank you, your review is now shown!', formError: 'Please enter your name, pick a rating, and write a review.', reviewBtn: 'Write a Review', reviewSample: 'Sample review', reviewSampleText: 'The therapist was friendly and the massage was just right. My body felt much lighter afterwards.', reviewWa: 'Hello Yurumy, I would like to leave a review: ',
+        testiQuote: '[Write a real customer testimonial here.]', testiName: '[Customer name], [city]',
+        locEyebrow: 'Main location', locTitle: 'Main Location & Service Hours',
+        addrLabel: 'Address', addr: 'Jl. Kanguru Selatan IX, Gayamsari No. 18',
+        hoursLabel: 'Service hours', hours: '08:00 WIB - 00:00 WIB',
+        adminBtn: 'Reserve Now', mapBtn: 'View Location Map',
+        mapText: 'Yurumy Location Map',
+        ctaTitle: 'Ready to unwind with your family?', ctaText: 'Book your slot now, we look forward to welcoming you at Yurumy.',
+        ctaBtn: 'Chat on WhatsApp'
+      },
+      ja: {
+        code: 'JPN', langLabel: '言語を選択', menuLabel: 'メニュー',
+        navAbout: '私たちについて', navServices: 'メニュー', navPrice: '料金', navLocation: 'アクセス', navContact: 'お問い合わせ', navFaq: 'よくあるご質問',
+        navLayanan: 'ご利用方法', navJobs: '採用情報', optOnsite: '店舗へのご来店', optHome: '出張（ホームケア）', optTherapist: 'セラピストパートナー', optFranchise: 'フランチャイズ・パートナーシップ',
+        onsiteText: '申し訳ございません。現在、店舗はございません。ホームケアサービスをお選びください。', onsiteBtn: 'ホームケアを選ぶ',
+        homeText: 'WhatsAppからご予約ください。', homeBtn: 'WhatsAppで予約する',
+        therapistText: 'Yurumyのセラピストパートナーにご興味はありますか？WhatsAppでご連絡ください。', franchiseText: 'COMING SOON', mgmtBtn: 'マネジメントに連絡', contactBtn: 'WhatsAppで連絡する',
+        greet: { pagi: 'おはようございます', siang: 'こんにちは', sore: 'こんにちは', malam: 'こんばんは' },
+        faqEyebrow: 'FAQ', faqTitle: 'よくあるご質問', faqItems: [{"q": "Yurumyではどのようなサービスをご利用いただけますか？", "a": "Yurumyでは、からだがより心地よくリラックスし、すっきりと整うよう、マッサージとリフレクソロジーをご提供しています。"}, {"q": "セラピストを指名できますか？", "a": "セラピストのご希望は、ご予約の際にお知らせください。セラピストの空き状況はスケジュールにより異なります。"}, {"q": "事前の予約は必要ですか？", "a": "必須ではありませんが、お客さまのご希望に合わせて時間とセラピストをご用意できるよう、ご予約をおすすめします。"}, {"q": "フルボディマッサージは男性・女性どちらも受けられますか？", "a": "はい。Yurumyは男性・女性どちらのお客さまにもご利用いただけ、性別に合わせた施術を行います。"}, {"q": "お子さまの施術は受け付けていますか？", "a": "はい、お子さまの施術も承っております。"}, {"q": "カップル向けのサービスはありますか？", "a": "はい、カップルでご利用いただけるサービスをご用意しています。"}, {"q": "ご予約の方法を教えてください。", "a": "ご予約はWhatsAppで承ります。ご希望のサービスと日時をお知らせください。"}, {"q": "お支払い方法を教えてください。", "a": "施術後に、現金、銀行振込、またはQRISでお支払いいただけます。"}, {"q": "施術時間はどのくらいですか？", "a": "複数の所要時間をご用意しています。選択肢と料金はお問い合わせください。"}, {"q": "Yurumyでは「プラスプラス」のようなサービスはありますか？", "a": "いいえ。Yurumyは、性別に合わせた施術のみをご提供しています。"}],
+        heroEyebrow: 'ご家族のためのマッサージ＆リフレクソロジー',
+        heroTitle: '少し足を止めて、からだにも、ご家族にも安らぎを。',
+        heroText: 'Yurumyで、あたたかく静かな空間の中、マッサージとリフレクソロジーをお楽しみください。お父さま、お母さま、おじいさま、おばあさままで、お一人でもご家族そろってもご利用いただけます。',
+        c1: '親切でプロフェッショナルなセラピスト', c3: '出張交通費無料', c4: 'かんたん予約', c5: '料金は80,000ルピアから', cs0: '対応エリア', cs1: '対応：',
+        v1t: '8万ルピアから', v1d: 'ご家族みなさまに優しい料金です。', v4d: 'セラピストがご指定の場所へお伺いします。', v4t0: '対応エリア', v4t1: '出張対応：',
+        v2t: '静かな空間', v2d: '心もからだもゆっくり休めるよう、心地よい空間をご用意しています。',
+        v3t: 'かんたん予約', v3d: 'WhatsAppからご予約いただけます。長くお待たせしません。',
+        aboutEyebrow: '私たちについて', aboutTitle: '私たちについて',
+        aboutP1: 'Yurumy Family Massage & Reflexologyは、ご家族の健康のためのマッサージの場とサービスとして、2024年に創業しました。',
+        aboutP2: 'Yurumyリフレクソロジーのセラピストは全員が確かな技術を持つプロフェッショナルであり、「お客さまへの最高のサービス」を大切にしています。',
+        aboutP3: '中国式と日本式のリフレクソロジーに、インドネシア伝統の技術を組み合わせたYurumyの施術は、からだの健やかさに役立つことが実証されています。',
+        svcEyebrow: 'メニュー', svcTitle: 'メニュー',
+        s1t: 'フットリフレクソロジー', s1d: '足の裏とふくらはぎの反射区を刺激し、血のめぐりを促して一日の疲れやだるさをやわらげます。',
+        s2t: 'フルボディマッサージ', s2d: '頭から足先まで全身をていねいにほぐし、こわばった筋肉をゆるめてすっきりとした心地へ導きます。',
+        s3t: 'タイマッサージ', s3d: 'タイ式の圧とストレッチを組み合わせ、筋肉や関節をほぐして血のめぐりを促し、からだのしなやかさを取り戻します。',
+        s4t: 'ミックストリートメント', s4d: 'フットリフレクソロジーとフルボディマッサージを一度の来店で楽しめるお得なセットです。別々にご利用いただくよりお得な料金でご提供します。',
+        svcNote: '上記のメニューは仮の例です。実際のYurumyのメニューに合わせて変更してください。',
+        priceEyebrow: '料金', priceTitle: 'わかりやすい料金。', priceNote: 'Yurumyのメニューに合わせて、所要時間と料金を入力してください。',
+        dur: '[所要時間]分', famMeta: 'フットリフレクソロジー＋フルボディマッサージ、[所要時間]分', soon: '写真は準備中です', zoom: '詳細を見る', close: '閉じる', priceTag: 'Rp [金額]',
+        c1t: 'リフレクソロジー', c1d: '足裏とふくらはぎの反射区をほぐし、疲れた足をリラックスさせます。',
+        c2t: 'タイ式マッサージ', c2d: 'セラピストがリードする圧とストレッチで、からだをやわらかくほぐします。',
+        c3t: 'フルボディマッサージ', c3d: '肩から足先まで全身をほぐし、一日の疲れを解きほぐします。',
+        c4t: 'フェイシャル指圧（トトック・ワジャ）', c4d: 'お顔、こめかみ、頭をやさしい圧でほぐします。',
+        c5t: 'イヤーキャンドル', c5d: '経験を積んだセラピストが行う、耳のリラクゼーションです。',
+        c6t: 'バック＆ショルダー', c6d: '張りを感じる背中と肩を集中的にほぐします。',
+        c7t: 'ミックストリートメント', c7d: '1回の来店で2つのメニューを。ボディマッサージにイヤーキャンドルまたはリフレクソロジーを組み合わせます。',
+        areaTitle: 'Yurumyのセラピストが対応する都市', areaSub: 'お住まいの都市を選ぶと、出張サービスと料金をご覧いただけます。', areaNote: 'お住まいの都市が見つからない場合は、管理者へ', navArea: '対応エリア',
+        cityBack: '戻る', cityPre: '', citySuf: 'の出張マッサージ', cityIntro: 'Yurumyのセラピストがご自宅へお伺いします。メニューを選び、WhatsAppでご予約ください。', orderNow: '今すぐ予約', waMsg: 'こんにちは、{city}で{name}を予約したいです。',
+        priceTitle: '料金表', priceCol1: 'メニュー', priceCol2: '料金', minUnit: '分', priceNote: '料金と日程はWhatsAppでご確認ください。',
+        bkPickDur: '時間を選ぶ：', bkTitle: 'ご予約情報', bkSummary: 'ご注文内容', bkCityLabel: '都市', bkCustomer: 'お客さま情報', bkName: 'お名前（フルネーム）', bkNameShort: 'お名前', bkPhone: '電話／WhatsApp番号', bkCount: 'ご利用人数', bkAddMore: '別のメニューを追加（別のお客さま用）', bkRemove: '削除', bkOneTherapist: 'お1人につきセラピスト1名です。お客さまごとに異なるメニューを選び、セラピストの性別をお選びください。', bkPerson: 'お客さま', bkChange: '変更', bkTherapist: 'セラピスト', bkMale: '男性', bkFemale: '女性', bkLoc: '施術場所', bkApt: 'アパート', bkHotel: 'ホテル', bkHome: 'ご自宅', bkAddr: '住所', bkAddrApt: '住所（アパート名、棟、階、部屋番号）', bkAddrHotel: '住所（ホテル名、部屋番号）', bkAddrHome: 'ご自宅の住所', bkLandmark: '目印', bkSched: 'ご希望の日時', bkDate: '日付', bkTime: '時間', bkTotalLabel: '施術料金合計', bkNext: '内容を確認', bkOrderList: 'ご注文', bkDetail: 'ご予約詳細', bkEdit: '内容を修正', bkClose: '閉じる', bkDoneTitle: 'ご注文を送信しました', bkCode: '注文コード', bkDoneText: 'ご注文内容をYurumy管理者宛てのWhatsAppに用意しました。WhatsAppが開かない場合は下のボタンを押してください。日程とセラピストは管理者がご連絡します。', bkSendWa: '管理者にWhatsAppで送る', bkPickTitle: 'メニューと時間を選ぶ', bkErr: 'お名前、有効なWhatsApp番号、各お客さまのセラピストの性別、場所の種類、住所をご入力ください。',
+        jobTitle: 'Yurumy セラピストパートナー募集', jobQualTitle: '応募資格：', jobQual: '1. 45歳以下\n2. 学歴不問\n3. セラピストとしての経験がある方\n4. 礼儀正しく、マナーのある方\n5. 人を助け、癒したいという思いのある方\n6. 有効な携帯電話番号をお持ちの方\n7. 地図を読める方', jobReqTitle: '提出書類：', jobReq: '1. 応募書類\n2. 最新の履歴書（CV）\n3. 家族カード（Kartu Keluarga）のコピー\n4. 身分証（KTP）のコピー\n5. BNSP資格をお持ちの場合は加点（任意）\n6. 無犯罪証明（SKCK）（お持ちの場合）\n7. お住まいの都市', jobSend: '応募書類の送付先：', jobMailBtn: 'メールで応募する', jobMailSubject: 'Yurumy セラピストパートナー応募',
+        stepsEyebrow: '追加メニュー', stepsTitle: '追加メニュー',
+        st1t: 'フェイシャル指圧（トトック・ワジャ）', st1d: 'お顔のツボをやさしく押し、巡りを整えて、すっきりとリラックスした感覚へ。',
+        st2t: 'イヤーキャンドル', st2d: 'あたたかく心地よいイヤーキャンドルで、耳と頭まわりをゆったりほぐします。',
+        testiTitle: 'Yurumyのトリートメントを体験したご家族のお話。', reviewCta: 'ぜひレビューをお寄せください：', formName: 'お名前', formRating: '評価：', formText: 'レビューをここに入力してください…', formSend: 'レビューを送信', formThanks: 'ありがとうございます。レビューを表示しました！', formError: 'お名前、評価、レビューをご入力ください。', reviewBtn: 'レビューを書く', reviewSample: 'レビューの例', reviewSampleText: 'セラピストが親切で、ちょうどよい強さの施術でした。終わったあとは体がとても軽くなりました。', reviewWa: 'こんにちは、Yurumyのレビューを書きたいです：',
+        testiQuote: '[お客さまの実際の感想をここに記入してください。]', testiName: '[お客さまのお名前]、[都市]',
+        locEyebrow: '本店', locTitle: '本店の所在地・サービス時間',
+        addrLabel: '住所', addr: 'Jl. Kanguru Selatan IX, Gayamsari No. 18',
+        hoursLabel: 'サービス時間', hours: '08:00 WIB - 00:00 WIB',
+        adminBtn: '今すぐ予約', mapBtn: '地図で場所を見る',
+        mapText: 'Yurumyの地図',
+        ctaTitle: 'ご家族で、ひと休みしませんか？', ctaText: 'ご予約はお気軽にどうぞ。Yurumyでお待ちしています。',
+        ctaBtn: 'WhatsAppでチャット'
+      }
+    };
+
+    const lang = this.state.lang;
+    const nav = this.state.scrolled || this.state.menuOpen || this.state.langOpen
+      ? { bg: 'rgba(31,77,63,0.66)', blur: 'blur(14px) saturate(1.2)', bd: 'rgba(255,255,255,0.14)' }
+      : { bg: 'transparent', blur: 'none', bd: 'transparent' };
+    const on = 'rgba(255,255,255,0.14)';
+    const off = 'transparent';
+    const pick = (l) => () => this.setState({ lang: l, langOpen: false });
+
+    const t = langs[lang];
+    // Isi alamat foto di sini setelah foto diunggah: s1 Refleksi, s2 Full Body, s3 Thai, s4 Mix Treatment
+    const photos = ['images/098aab03d6d22c3e1148ab46f059a5cb.jpg', 'images/cde87767accff548795ca360a5c2c27d.jpg', 'images/1217c2723b36db77728859f7e6b27acb.jpg', 'images/7415cd0b5c875381dd20bab5a36cd757.jpg', 'images/270d130bd022eb4acee0750b875df3f7.jpg', 'images/1a76462de4e9e35df925ee8c2fe1aa58.jpg', ''];
+    const raw = [
+      ['01', t.c1t, t.c1d], ['02', t.c2t, t.c2d], ['03', t.c3t, t.c3d], ['04', t.c4t, t.c4d],
+      ['05', t.c5t, t.c5d], ['06', t.c6t, t.c6d], ['07', t.c7t, t.c7d]
+    ];    const allCards = raw.map(([no, title, text], i) => {
+      const photo = photos[i];
+      return {
+        no, title, text, photo,
+        hasPhoto: !!photo,
+        noPhoto: !photo,
+        soon: t.soon,
+        zoomLabel: t.zoom + ': ' + title,
+        open: () => this.setState({ lbIndex: i })
+      };
+    });
+    const cards = allCards;
+    const li = this.state.lbIndex;
+    const cur = li >= 0 ? allCards[li] : null;
+    const lb = this.state.aboutOpen
+      ? { open: true, photo: 'images/82f41b29e3c1f4fc5bfa97bd0c169df3.jpg', hasPhoto: true, noPhoto: false, hasText: false, title: 'Yurumy Family Massage & Reflexology', text: '', soon: t.soon, closeLabel: t.close }
+      : cur
+      ? { open: true, photo: cur.photo, hasPhoto: cur.hasPhoto, noPhoto: cur.noPhoto, hasText: true, title: cur.title, text: cur.text, soon: t.soon, closeLabel: t.close }
+      : { open: false, photo: '', hasPhoto: false, noPhoto: true, hasText: true, title: '', text: '', soon: t.soon, closeLabel: t.close };
+
+    const fi = this.state.faqIndex;
+    const faqs = t.faqItems.map((it, i) => ({
+      q: it.q,
+      a: it.a,
+      open: fi === i,
+      sign: fi === i ? '\u2212' : '+',
+      toggle: () => this.setState({ faqIndex: this.state.faqIndex === i ? -1 : i })
+    }));
+
+    const k = this.state.info;
+    const infoMap = {
+      onsite: { title: t.optOnsite, text: t.onsiteText, btn: t.onsiteBtn },
+      home: { title: t.optHome, text: t.homeText, btn: t.homeBtn },
+      therapist: { title: t.jobTitle, text: '', btn: '', job: true },
+      franchise: { title: t.optFranchise, text: t.franchiseText, btn: t.mgmtBtn, soon: true }
+    };
+    const cur2 = infoMap[k];
+    const info = cur2
+      ? { open: true, title: cur2.title, text: cur2.text, btn: cur2.btn, isOnsite: k === 'onsite', isWa: k !== 'onsite' && !cur2.job && !cur2.soon, isSoon: !!cur2.soon, isJob: !!cur2.job, notJob: !cur2.job, maxW: cur2.job ? '560px' : '480px', mailHref: 'mailto:halo.yurumymassage@gmail.com?subject=' + encodeURIComponent(t.jobMailSubject), closeLabel: t.close }
+      : { open: false, title: '', text: '', btn: '', isOnsite: false, isWa: false, isSoon: false, isJob: false, notJob: true, maxW: '480px', mailHref: '', closeLabel: t.close };
+    const showInfo = (key) => () => this.setState({ info: key, menuOpen: false, langOpen: false });
+
+
+    // ===== Area layanan, halaman kota, daftar harga =====
+    // Isi nama wilayah dan kota di sini (maksimal 16 kota per wilayah).
+    const areas = [
+      { title: 'Jawa Tengah', cities: ['Ambarawa', 'Banjarnegara', 'Banyumas', 'Jepara', 'Kab. Semarang', 'Kota Semarang', 'Magelang', 'Pati', 'Purwokerto Selatan', 'Purwokerto Timur', 'Purwokerto Utara', 'Salatiga', 'Surakarta', 'Temanggung', 'Wonosobo'] },
+      { title: 'Jawa Barat', cities: ['Bandung', 'Bekasi', 'Bogor', 'Cianjur', 'Cirebon', 'Garut', 'Indramayu', 'Tasikmalaya'] }
+    ];    const rp = (n) => 'Rp' + Math.round(n).toLocaleString('id-ID');
+    // [menit, harga, catatan] per perawatan, urutan sama dengan kartu Perawatan
+    const priceData = [
+      [[60, 80000], [90, 120000]],
+      [[60, 125000], [90, 170000], [120, 215000]],
+      [[60, 135000], [90, 185000], [120, 235000]],
+      [[30, 75000], [60, 100000]],
+      [[30, 85000]],
+      [[30, 80000]],
+      [[90, 195000, 'Body Massage 60 + Ear Candle 30'], [120, 205000, 'Body Massage 60 + Reflexology 60']]
+    ];
+    const names = allCards.map((c) => c.title);
+    const minU = t.minUnit;
+    const priceRows = [];
+    priceData.forEach((opts, i) => opts.forEach((o) => {
+      priceRows.push({ name: names[i] + ' ' + o[0] + ' ' + minU, price: rp(o[1]), note: o[2] || '', hasNote: !!o[2] });
+    }));
+    let adCityTitle = t.cs0;
+    try {
+      const qp = new URLSearchParams(window.location.search);
+      let raw = (qp.get('kota') || qp.get('city') || qp.get('area') || qp.get('loc') || '').replace(/[+_-]/g, ' ').trim();
+      if (raw && raw.length <= 40 && /^[A-Za-z .]+$/.test(raw)) {
+        let nice = '';
+        areas.forEach((a) => a.cities.forEach((c) => { if (c.toLowerCase().replace(/^(kota|kab\.)\s*/, '') === raw.toLowerCase().replace(/^(kota|kab\.?)\s*/, '')) nice = c.replace(/^(Kota|Kab\.)\s*/, ''); }));
+        if (!nice) nice = raw.replace(/\b\w/g, (m) => m.toUpperCase());
+        adCityTitle = t.cs1 + nice;
+      }
+    } catch (e) {}
+    if (this.state.gpsCity) adCityTitle = t.cs1 + this.state.gpsCity;
+    const regions = areas.map((a) => {
+      const o = { title: a.title };
+      for (let i = 1; i <= 16; i++) {
+        const nm = a.cities[i - 1];
+        o['s' + i] = nm ? { on: true, name: nm, open: () => this.setState({ city: nm }) } : { on: false, name: '', open: () => {} };
+      }
+      return o;
+    });
+    const city = this.state.city;
+    // ===== Alur pemesanan =====
+    const combos = [];
+    const offsets = [];
+    priceData.forEach((opts, i) => { offsets.push(combos.length); opts.forEach((o) => combos.push({ ti: i, min: o[0], price: o[1], note: o[2] || '' })); });
+    const nameOfT = (c, tt) => tt['c' + (c.ti + 1) + 't'];
+    const comboText = (c, tt) => nameOfT(c, tt) + ' ' + c.min + ' ' + tt.minUnit;
+    const selMap = this.state.sel;
+    const bkSetRaw = (patch) => this.setState({ bk: Object.assign({}, this.state.bk, patch) });
+    const startBooking = (ci) => {
+      const prev = this.state.bk || {};
+      this.setState({ bk: { open: true, step: 'form', name: prev.name || '', phone: prev.phone || '', persons: [{ combo: ci, gender: '' }], locType: '', addr: '', landmark: '', date: '', time: '', picker: -1, error: '', code: '', waHref: '' } });
+    };
+    const cityCards = allCards.map((c, i) => {
+      const o = { title: c.title, text: c.text, photo: c.photo, hasPhoto: !!c.photo, noPhoto: !c.photo, soon: c.soon };
+      const cur = selMap[i] || 0;
+      for (let j = 0; j < 3; j++) {
+        const op = priceData[i][j];
+        o['r' + (j + 1)] = op
+          ? { on: true, label: op[0] + ' ' + minU + (op[2] ? ' (' + op[2] + ')' : ''), price: rp(op[1]), sel: cur === j, bg: cur === j ? '#DCE9E1' : '#FFFFFF', bd: cur === j ? '#356858' : '#DCE9E1', dot: cur === j ? '#356858' : 'transparent', pick: () => this.setState({ sel: Object.assign({}, this.state.sel, { [i]: j }) }) }
+          : { on: false, label: '', price: '', sel: false, bg: '', bd: '', dot: '', pick: () => {} };
+      }
+      o.book = () => startBooking(offsets[i] + cur);
+      return o;
+    });
+    // --- data pemesanan
+    const bk = this.state.bk;
+    const bkOpen = !!(bk && bk.open);
+    let bkv = {};
+    if (bkOpen) {
+      const bkSet = bkSetRaw;
+      const persons = bk.persons;
+      const total = persons.reduce((a, p) => a + combos[p.combo].price, 0);
+      const setPerson = (i, patch) => { const ps = persons.slice(); ps[i] = Object.assign({}, ps[i], patch); bkSet({ persons: ps, error: '' }); };
+      const locNames = { apt: t.bkApt, hotel: t.bkHotel, home: t.bkHome };
+      const segs = (on) => ({ bg: on ? '#1F4D3F' : '#FFFFFF', color: on ? '#FFFFFF' : '#1B2E24' });
+      const lt = bk.locType;
+      const addrPhMap = { apt: t.bkAddrApt, hotel: t.bkAddrHotel, home: t.bkAddrHome };
+      const genderName = (g) => (g === 'M' ? t.bkMale : g === 'F' ? t.bkFemale : '-');
+      const fmtDate = (d) => d ? d.split('-').reverse().join('-') : '';
+      const sched = (bk.date || bk.time) ? [fmtDate(bk.date), bk.time].filter(Boolean).join(' ') : '-';
+      bkv = {
+        bkOpen: true,
+        bkIsForm: bk.step === 'form', bkIsSummary: bk.step === 'summary', bkIsDone: bk.step === 'done',
+        bkHeading: bk.step === 'form' ? t.bkTitle : bk.step === 'summary' ? t.bkSummary : t.bkDoneTitle,
+        bkCityLine: t.bkCityLabel + ': ' + city,
+        bkName: bk.name, bkPhone: bk.phone, bkAddr: bk.addr, bkLandmark: bk.landmark, bkDate: bk.date, bkTime: bk.time,
+        bkOnName: (e) => bkSet({ name: e.target.value, error: '' }),
+        bkOnPhone: (e) => bkSet({ phone: e.target.value, error: '' }),
+        bkOnAddr: (e) => bkSet({ addr: e.target.value, error: '' }),
+        bkOnLandmark: (e) => bkSet({ landmark: e.target.value }),
+        bkOnDate: (e) => bkSet({ date: e.target.value }),
+        bkOnTime: (e) => bkSet({ time: e.target.value }),
+        bkCount: persons.length,
+        bkCanAdd: persons.length < 6,
+        bkAdd: () => { if (persons.length < 6) { const ps = persons.concat([{ combo: persons[persons.length - 1].combo, gender: '' }]); bkSet({ persons: ps, picker: ps.length - 1 }); } },
+        bkPersons: persons.map((p, i) => {
+          const c = combos[p.combo];
+          const m = segs(p.gender === 'M'), f = segs(p.gender === 'F');
+          return { title: t.bkPerson + ' ' + (i + 1), canRemove: persons.length > 1, remove: () => bkSet({ persons: persons.filter((_, k) => k !== i), picker: -1 }), label: comboText(c, t), price: rp(c.price), change: () => bkSet({ picker: i }), mBg: m.bg, mColor: m.color, fBg: f.bg, fColor: f.color, pickM: () => setPerson(i, { gender: 'M' }), pickF: () => setPerson(i, { gender: 'F' }) };
+        }),
+        bkTotal: rp(total),
+        locAptBg: segs(lt === 'apt').bg, locAptColor: segs(lt === 'apt').color,
+        locHotelBg: segs(lt === 'hotel').bg, locHotelColor: segs(lt === 'hotel').color,
+        locHomeBg: segs(lt === 'home').bg, locHomeColor: segs(lt === 'home').color,
+        bkPickApt: () => bkSet({ locType: 'apt', error: '' }),
+        bkPickHotel: () => bkSet({ locType: 'hotel', error: '' }),
+        bkPickHome: () => bkSet({ locType: 'home', error: '' }),
+        bkHasLoc: !!lt, bkAddrPh: addrPhMap[lt] || '',
+        bkError: bk.error,
+        bkGoSummary: () => {
+          const digits = bk.phone.replace(/\D/g, '');
+          if (!bk.name.trim() || digits.length < 9 || persons.some((p) => !p.gender) || !lt || !bk.addr.trim()) { bkSet({ error: t.bkErr }); return; }
+          bkSet({ step: 'summary', error: '' });
+          try { window.scrollTo(0, 0); } catch (e) {}
+        },
+        bkBack: () => bkSet({ step: 'form' }),
+        bkSumPersons: persons.map((p, i) => { const c = combos[p.combo]; return { title: t.bkPerson + ' ' + (i + 1), line: comboText(c, t) + ' \u00b7 ' + t.bkTherapist + ' ' + genderName(p.gender), price: rp(c.price) }; }),
+        bkSumCity: city, bkSumName: bk.name.trim(), bkSumPhone: bk.phone.trim(), bkSumLoc: locNames[lt] || '-', bkSumAddr: bk.addr.trim(), bkSumLandmark: bk.landmark.trim() || '-', bkSumSched: sched,
+        bkConfirm: () => {
+          const code = 'YRM-' + String(Date.now()).slice(-6) + Math.floor(Math.random() * 90 + 10);
+          const idL = langs.id;
+          const gId = (g) => (g === 'M' ? 'Laki-laki' : 'Perempuan');
+          const lines = persons.map((p, i) => { const c = combos[p.combo]; return (i + 1) + '. ' + comboText(c, idL) + ' - Terapis ' + gId(p.gender) + ' - ' + rp(c.price); });
+          const msg = ['*PESANAN BARU YURUMY*', 'Kode: ' + code, 'Kota: ' + city, 'Nama: ' + bk.name.trim(), 'WhatsApp: ' + bk.phone.trim(), 'Jumlah orang: ' + persons.length, '', '*Pesanan*'].concat(lines).concat(['', '*Total treatment: ' + rp(total) + '*', '', 'Lokasi: ' + (({ apt: 'Apartemen', hotel: 'Hotel', home: 'Rumah' })[lt]), 'Alamat: ' + bk.addr.trim(), 'Patokan: ' + (bk.landmark.trim() || '-'), 'Jadwal: ' + sched]).join('\n');
+          const href = 'https://wa.me/6285799672491?text=' + encodeURIComponent(msg);
+          try {
+            const old = JSON.parse(window.localStorage.getItem('yurumy_orders') || '[]');
+            old.unshift({ code, city, total, at: Date.now() });
+            window.localStorage.setItem('yurumy_orders', JSON.stringify(old.slice(0, 30)));
+          } catch (e) {}
+          bkSet({ step: 'done', code, waHref: href });
+          try { window.open(href, '_blank'); } catch (e) {}
+        },
+        bkCode: bk.code, bkWaHref: bk.waHref,
+        bkClose: () => this.setState({ bk: Object.assign({}, this.state.bk, { open: false }) }),
+        bkPickerOpen: bk.picker >= 0,
+        bkClosePicker: () => bkSet({ picker: -1 }),
+        bkPickItems: combos.map((c, k) => {
+          const on = bk.picker >= 0 && persons[bk.picker] && persons[bk.picker].combo === k;
+          return { label: comboText(c, t) + (c.note ? ' (' + c.note + ')' : ''), price: rp(c.price), bg: on ? '#DCE9E1' : '#FFFFFF', bd: on ? '#356858' : '#D3E0D7', pick: () => { const ps = persons.slice(); ps[bk.picker] = Object.assign({}, ps[bk.picker], { combo: k }); bkSet({ persons: ps, picker: -1 }); } };
+        })
+      };
+    } else {
+      bkv = { bkOpen: false, bkIsForm: false, bkIsSummary: false, bkIsDone: false, bkPickerOpen: false, bkPersons: [], bkSumPersons: [], bkPickItems: [], bkHasLoc: false };
+    }
+    const cityTitle = t.cityPre + city + t.citySuf;
+    // Daftar ulasan pelanggan. Tambahkan ulasan baru di sini (sample: true menampilkan label contoh).
+    const reviewData = this.state.extraReviews.concat([
+      { name: 'Rani A.', stars: 5, text: t.reviewSampleText, sample: true }
+    ]);
+    const reviews = reviewData.map((r) => ({
+      name: r.name, text: r.text, sample: !!r.sample,
+      initial: r.name.charAt(0).toUpperCase(),
+      stars: '\u2605'.repeat(r.stars), rest: '\u2605'.repeat(5 - r.stars),
+      label: r.stars + '/5'
+    }));
+    const starBtns = [1, 2, 3, 4, 5].map((n) => ({
+      label: n + '/5', color: n <= this.state.rvStars ? '#E0A526' : '#BFD0C6',
+      pick: () => this.setState({ rvStars: n, rvMsg: '' })
+    }));
+    const sendReview = () => {
+      const name = this.state.rvName.trim(), text = this.state.rvText.trim(), stars = this.state.rvStars;
+      if (!name || !text || !stars) { this.setState({ rvMsg: t.formError }); return; }
+      const list = [{ name, text, stars }].concat(this.state.extraReviews).slice(0, 20);
+      try { window.localStorage.setItem('yurumy_reviews', JSON.stringify(list)); } catch (e) {}
+      this.setState({ extraReviews: list, rvName: '', rvText: '', rvStars: 0, rvMsg: t.formThanks });
+    };
+    const onName = (e) => this.setState({ rvName: e.target.value, rvMsg: '' });
+    const onText = (e) => this.setState({ rvText: e.target.value, rvMsg: '' });
+    const rvName = this.state.rvName, rvText = this.state.rvText, rvMsg = this.state.rvMsg;
+
+    return {
+      greeting: t.greet[auto],
+      ...bkv,
+      adCityTitle, regions, priceRows, cityCards, cityTitle, reviews, starBtns, sendReview, onName, onText, rvName, rvText, rvMsg,
+      cityOpen: !!city,
+      closeCity: () => this.setState({ city: '' }),
+      clock,
+      info,
+      subLayanan: this.state.subLayanan,
+      subJobs: this.state.subJobs,
+      signLayanan: this.state.subLayanan ? '\u2212' : '+',
+      signJobs: this.state.subJobs ? '\u2212' : '+',
+      toggleLayanan: () => this.setState({ subLayanan: !this.state.subLayanan }),
+      toggleJobs: () => this.setState({ subJobs: !this.state.subJobs }),
+      openOnsite: showInfo('onsite'),
+      openHome: showInfo('home'),
+      openTherapist: showInfo('therapist'),
+      openFranchise: showInfo('franchise'),
+      closeInfo: () => this.setState({ info: '' }),
+      faqs,
+      cards,
+      lb,
+      closeLb: () => this.setState({ lbIndex: -1, aboutOpen: false }),
+      openAbout: () => this.setState({ aboutOpen: true }),
+      stop: (e) => { if (e && e.stopPropagation) e.stopPropagation(); },
+      phase,
+      accent: phase.accent,
+      nav,
+      t: langs[lang],
+      isId: lang === 'id',
+      isEn: lang === 'en',
+      isJa: lang === 'ja',
+      menuOpen: this.state.menuOpen,
+      langOpen: this.state.langOpen,
+      bgId: lang === 'id' ? on : off,
+      bgEn: lang === 'en' ? on : off,
+      bgJa: lang === 'ja' ? on : off,
+      toggleMenu: () => this.setState({ menuOpen: !this.state.menuOpen, langOpen: false }),
+      toggleLang: () => this.setState({ langOpen: !this.state.langOpen, menuOpen: false }),
+      closeAll: () => this.setState({ menuOpen: false, langOpen: false }),
+      pickId: pick('id'),
+      pickEn: pick('en'),
+      pickJa: pick('ja')
+    };
+  }
+}
+
+window.__mount(Component);
+</script>
+</body>
+</html>
